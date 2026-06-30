@@ -1,0 +1,40 @@
+id: market_regime
+name: Market Regime
+description: Compact regime definition for toy pipeline examples.
+dimensions:
+  rates:
+    description: Direction of policy-rate and front-end-rate pressure.
+    primary_indicators:
+      - treasury_2y
+      - fed_funds_rate
+    values:
+      - easing
+      - tightening
+      - uncertain
+    rules:
+      - falling 2y yields with dovish stance implies easing
+      - rising 2y yields with hawkish stance implies tightening
+  credit:
+    description: Credit risk appetite and spread direction.
+    primary_indicators:
+      - hy_oas
+      - ig_oas
+      - vix
+    values:
+      - risk_on
+      - risk_off
+      - dispersion
+    rules:
+      - widening HY spreads and rising VIX imply risk_off
+  liquidity:
+    description: Availability and cost of credit-market liquidity.
+    primary_indicators:
+      - financial_stress_index
+      - ig_oas
+    values:
+      - supportive
+      - tightening
+    rules:
+      - low stress and tight IG spreads imply supportive liquidity
+credit_implications:
+  - Regime labels should change priors for 1-week to 3-month spread moves.

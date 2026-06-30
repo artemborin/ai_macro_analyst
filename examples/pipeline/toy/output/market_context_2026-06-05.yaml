@@ -1,0 +1,98 @@
+as_of_date: '2026-06-07'
+market_data_as_of: '2026-06-05'
+data_freshness:
+  status: holiday_carry_forward
+  run_date: '2026-06-07'
+  market_data_as_of: '2026-06-05'
+  expected_market_data_as_of: '2026-06-05'
+  max_lag_days: 2
+  max_allowed_lag_days: 3
+  is_market_day: false
+  source_dates:
+    historical_fred: '2026-06-05'
+    historical_yfinance: '2026-06-05'
+    historical_ecb: '2026-06-05'
+    latest_snapshot: '2026-06-05'
+market_regime:
+  rates: easing
+  credit: risk_off
+  liquidity: supportive
+dominant_narratives:
+  - id: credit_risk_off
+    description: "Credit risk appetite is weakening as HY spreads widen, HYG falls, and volatility rises."
+    confidence: medium
+    evidence:
+      - "Market stats: HY OAS rose to 3.65 with a 1w widening of 0.45."
+      - "Market stats: HYG fell to 78.10 with a 1w change of -1.76%."
+      - "Market stats: VIX rose to 21.0, above the normal/benign boundary in the toy fixture."
+      - "News context: credit ETF underperformance is linked to wider spreads and weaker risk appetite."
+  - id: oil_supply_shock
+    description: "Oil strength is adding inflation and margin-risk pressure despite a mildly dovish policy backdrop."
+    confidence: low
+    evidence:
+      - "Market stats: oil WTI rose to 79.20 with a positive 1w move in the toy snapshot."
+      - "News context: oil shipping disruption is escalating with medium severity."
+      - "Stance: Fed and ECB are mildly dovish, but both remain data dependent."
+scenarios:
+  - name: "Orderly spread widening"
+    narrative: credit_risk_off
+    probability: 0.45
+    impact_channels:
+      - "Lower risk appetite raises refinancing premia for high-yield issuers."
+      - "Credit ETF weakness transmits through outflows and secondary-market liquidity."
+    affected_sectors:
+      - high_yield
+      - leveraged_loans
+      - financials
+    indicators_to_watch:
+      - "HY OAS: watch whether 1w widening persists beyond the toy 0.45 move."
+      - "VIX: watch for sustained levels above 20."
+      - "HYG: watch whether ETF weakness continues after rates-adjusting against LQD."
+  - name: "Contained energy repricing"
+    narrative: oil_supply_shock
+    probability: 0.30
+    impact_channels:
+      - "Higher oil prices pressure transport and consumer margins."
+      - "Inflation expectations can slow the pace of expected policy easing."
+    affected_sectors:
+      - transportation
+      - consumer_discretionary
+      - energy
+    indicators_to_watch:
+      - "Oil WTI: watch 1w and 1m changes."
+      - "Breakeven 5y: watch for confirmation that oil is feeding inflation expectations."
+      - "Energy ETF: watch relative strength versus broad equities."
+  - name: "Rates relief offsets credit stress"
+    narrative: credit_risk_off
+    probability: 0.20
+    impact_channels:
+      - "Falling Treasury yields reduce all-in debt costs even as spreads widen."
+      - "Dovish central-bank stance cushions liquidity conditions."
+    affected_sectors:
+      - high_yield
+      - long_duration_credit
+    indicators_to_watch:
+      - "Treasury 2y: watch whether the toy 1w decline of -0.15 continues."
+      - "All-in HY cost: watch whether lower rates offset wider spreads."
+sector_impacts:
+  - sector: high_yield
+    direction: negative
+    strength: medium
+    channels:
+      - "spread widening"
+      - "risk appetite deterioration"
+    rationale: "HY is pressured by wider OAS and weaker ETF performance, partly cushioned by lower Treasury yields."
+  - sector: transportation
+    direction: negative
+    strength: medium
+    channels:
+      - "fuel input cost pressure"
+      - "margin compression"
+    rationale: "The oil shock narrative directly raises fuel costs for transport issuers."
+  - sector: energy
+    direction: mixed
+    strength: low
+    channels:
+      - "higher realized commodity prices"
+      - "broader risk-off financing pressure"
+    rationale: "Higher oil supports upstream cash flow, but credit risk-off can still tighten financing conditions."

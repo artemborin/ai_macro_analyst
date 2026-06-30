@@ -1,0 +1,35 @@
+id: oil_supply_shock
+name: Oil Supply Shock
+type: commodity
+description: Rising oil prices can tighten financial conditions through inflation expectations and margin pressure.
+related_concepts:
+  - oil_shock
+trigger_conditions:
+  - oil_wti rising over 1w or 1m
+  - inflation breakevens rising or policy stance resisting easing
+confirming_signals:
+  - energy equities outperform broad equities
+  - news themes show shipping or production disruption
+credit_sectors_affected:
+  - energy
+  - transportation
+  - consumer_discretionary
+scenarios_to_generate:
+  - name: "Contained energy repricing"
+    impact_channels:
+      - input cost pressure
+      - inflation expectations
+    affected_sectors:
+      - transportation
+      - consumer_discretionary
+  - name: "Persistent oil shock"
+    impact_channels:
+      - delayed rate cuts
+      - risk appetite deterioration
+    affected_sectors:
+      - high_yield
+      - cyclicals
+indicators_to_watch:
+  - oil_wti 1w and 1m change
+  - breakeven_5y
+  - energy_etf relative performance

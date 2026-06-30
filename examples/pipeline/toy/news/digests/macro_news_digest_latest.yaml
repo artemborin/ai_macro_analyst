@@ -1,0 +1,37 @@
+as_of: '2026-06-05'
+generated_at: '2026-06-05T21:00:00+00:00'
+item_count: 2
+top_items:
+  - date: '2026-06-05'
+    title: "Oil prices rise after shipping disruption"
+    source: Example News
+    url: https://example.invalid/oil
+    score: 8
+    topics:
+      - oil_supply_shock
+    impact_channels:
+      - energy input costs
+      - inflation expectations
+    affected_sectors:
+      - energy
+      - transportation
+  - date: '2026-06-05'
+    title: "Credit ETFs underperform as spreads drift wider"
+    source: Example Markets
+    url: https://example.invalid/credit
+    score: 7
+    topics:
+      - credit_spread_stress
+    impact_channels:
+      - refinancing window
+      - risk appetite
+    affected_sectors:
+      - high_yield
+      - financials
+topic_summaries:
+  oil_supply_shock:
+    item_count: 1
+    max_score: 8
+  credit_spread_stress:
+    item_count: 1
+    max_score: 7

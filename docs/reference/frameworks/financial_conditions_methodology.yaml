@@ -1,0 +1,168 @@
+title: "Financial Conditions Index Methodology"
+sources:
+  - name: "Brave & Butters (2011): Financial Conditions Indexes: A Fresh Look after the Financial Crisis"
+    url: "https://www.chicagofed.org/publications/economic-perspectives/2011/1q-brave-butters"
+  - name: "Ajello et al (2023): A New Index to Measure U.S. Financial Conditions"
+    url: "https://doi.org/10.17016/2380-7172.3281"
+date: timeless
+relevance: >
+  Two complementary FCI methodologies. The Chicago Fed NFCI captures broad
+  financial stress via 100 indicators and dynamic factor analysis. The Fed
+  Board FCI-G translates financial variable changes into GDP growth impact
+  using FRB/US model weights. Together they provide both a stress gauge
+  and an economic-impact estimate.
+
+content: |
+  TWO COMPLEMENTARY APPROACHES TO MEASURING FINANCIAL CONDITIONS:
+
+  1. CHICAGO FED NFCI (Brave-Butters, statistical approach)
+  Uses dynamic factor model (Doz, Giannone, Reichlin 2006) with EM
+  algorithm to extract a single latent factor from 100 financial
+  indicators: 47 weekly, 29 monthly, 24 quarterly variables spanning
+  back to 1971. The factor captures broad co-movement in financial
+  markets; positive values = tighter than average, negative = looser.
+
+  Three sub-categories and their weights:
+  - Money markets (28 indicators): 54% of adjusted FCI variance
+    Key variables: commercial paper spreads, Libor-Treasury spreads,
+    interest rate swap spreads, MOVE index, repo volumes
+  - Debt and equity markets (27 indicators):
+    Key variables: VIX (largest positive equity weight), HY/Baa
+    corporate spreads, ABS/MBS/CMBS spreads, CDS spreads, S&P
+    Financials relative performance (largest negative equity weight)
+  - Banking system (45 indicators): 41% of unadjusted but only 20%
+    of adjusted FCI variance
+    Key variables: jumbo-conforming mortgage spread, SLOOS lending
+    standards, CDS counterparty risk index, bank leverage
+
+  Critical insight: risk measures receive positive weights; liquidity
+  and leverage measures receive NEGATIVE weights. The NFCI adjusted
+  for economic conditions (CFNAI-MA3, PCE inflation) strips out the
+  portion of financial conditions explained by current economic
+  activity — what remains is the "excess" financial conditions that
+  predict future economic changes.
+
+  The adjusted NFCI is forward-looking relative to the unadjusted
+  NFCI: "When financial conditions are out of balance with economic
+  conditions for an extended period, a correction in the FCI tends
+  to result."
+
+  Forecasting power: the FCI residual (unexplained portion) improves
+  GDP forecasts at every horizon tested, with gains ranging from 1%
+  to 22% in MSFE reduction. Largest gains at short horizons (1-2
+  quarters). The adjusted FCI alone rarely improves forecasts — it
+  is the innovation (surprise) in financial conditions that matters.
+
+  2. FED BOARD FCI-G (Ajello et al, model-based approach)
+  Aggregates changes in 7 financial variables using impulse response
+  coefficients from the FRB/US model. Each variable's 3-month change
+  is weighted by its cumulative 1-year-ahead GDP growth impact.
+
+  Variables and their roles:
+  - Federal funds rate: largest rate-channel weight (β4-β0 = 0.10)
+  - 30-year mortgage rate: largest overall weight (β4-β0 = 0.22)
+  - BBB corporate bond yield: persistent weight (β4-β0 = 0.08,
+    stays ~0.10 through quarters 5-9)
+  - 10-year Treasury yield: NEGATIVE weights (small income effect
+    when holding private rates fixed — 10yr yield alone does not
+    transmit to GDP via private spending)
+  - Equity prices: negative weight (rising prices = easing)
+  - House prices: negative weight (rising prices = easing)
+  - Dollar index: positive weight (stronger dollar = tightening)
+
+  Interpretation: FCI-G value of +1.0 means financial conditions
+  are dragging GDP growth by 1 percentage point over the next year.
+  Zero = no net effect. The index responds to sustained changes more
+  than transitory spikes (by construction — uses 3-month changes).
+
+  Lookback windows: 1-year captures recent impulse, 3-year (baseline)
+  captures full lagged effects. Divergence between them reveals
+  whether past accommodation is still providing tailwinds.
+
+key_claims:
+  - claim: "Banking system indicators dominate the raw NFCI (41%) but money market indicators dominate after economic adjustment (54%)"
+    evidence: >
+      Brave-Butters: "Measures of the health of the banking system
+      capture 41 percent of the variation explained by our FCI... After
+      performing the same calculation on our adjusted FCI, money market
+      measures now dominate at 54 percent." Survey-based banking
+      indicators show largest weight declines because their variation
+      is mostly explained by economic activity and inflation.
+    conditions: >
+      The economic adjustment strips out the endogenous response of
+      banking conditions to the real economy, leaving the exogenous
+      financial conditions that predict future activity.
+
+  - claim: "The FCI-G mortgage rate has a larger GDP multiplier than any other variable including the fed funds rate"
+    evidence: >
+      Ajello et al Table 1: mortgage rate weight β4-β0 = 0.217 vs
+      fed funds rate β4-β0 = 0.100. The mortgage rate weight persists
+      strongly through quarters 2-6. BBB corporate yield weight is
+      smaller per-period (0.079) but the most persistent — it sustains
+      a weight of ~0.10 through quarter 9.
+    conditions: >
+      Derived from FRB/US model impulse responses. Assumes fixed
+      multipliers over time (the paper notes this as an assumption).
+
+  - claim: "The 10-year Treasury yield transmits to GDP primarily through private long-term rates, not directly"
+    evidence: >
+      Ajello et al: "The weights on the 10-year Treasury yield reflect
+      the feature in the FRB/US model that the transmission of changes
+      in long-term rates to real GDP mainly occurs through private
+      long-term rates such as the 30-year fixed mortgage rate and the
+      triple-B corporate bond yield. Following an unanticipated increase
+      in the 10-year Treasury yield, holding private long-term rates
+      fixed, there are no first-order effects on the private-expenditure
+      components of GDP."
+    conditions: >
+      This means movements in Treasury yields that do NOT pass through
+      to private rates (e.g., term premium changes absorbed by spreads)
+      have limited direct GDP impact.
+
+  - claim: "Past accommodation takes 1-3 years to fully work through the economy, creating offsetting effects during transitions"
+    evidence: >
+      Ajello et al on 2022-23: "the degree of tightening estimated
+      with a three-year lookback window is smaller than what is measured
+      by the index with a one-year lookback window. This difference is
+      due to the highly accommodative conditions that were in place in
+      the aftermath of the COVID-19 pandemic through mid-2021."
+    conditions: >
+      Works symmetrically: during easing cycles, past tightening
+      continues to drag for quarters. The 3-year lookback provides a
+      more complete picture of the net financial conditions impulse.
+
+applications:
+  - concept: market_regime
+    how: >
+      NFCI level defines the financial conditions dimension of regime.
+      Above +1.0 = stressed. The adjusted NFCI diverging from raw NFCI
+      signals regime transition ahead.
+
+  - concept: credit_liquidity
+    how: >
+      NFCI sub-indices decompose stress into money market, capital
+      market, and banking channels. The dominant stressed sub-index
+      identifies the transmission mechanism.
+
+  - narrative: fed_cuts_delayed
+    how: >
+      FCI-G quantifies the GDP impact of delayed cuts. If fed funds
+      remains elevated while other variables ease (equities up, dollar
+      weaker), FCI-G may show modest net impact even without cuts.
+
+diagnostic_signals:
+  nfci_components:
+    - "NFCI level and weekly change"
+    - "Adjusted NFCI vs raw NFCI divergence"
+    - "FCI residual (innovation in conditions)"
+    - "Money market sub-index"
+    - "Credit sub-index"
+    - "Leverage sub-index"
+
+  fci_g_components:
+    - "FCI-G 1-year lookback (current impulse)"
+    - "FCI-G 3-year lookback (net cumulative impact)"
+    - "FCI-G decomposition by variable"
+    - "Mortgage rate contribution"
+    - "BBB yield contribution"
+    - "Equity price contribution"

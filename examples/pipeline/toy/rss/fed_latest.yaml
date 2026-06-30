@@ -1,0 +1,10 @@
+source: federalreserve.gov
+as_of: '2026-06-05'
+item_count: 1
+items:
+  - date: '2026-06-05'
+    type: speech
+    speaker: Governor Example
+    title: "Inflation progress and credit conditions"
+    description: "A sample speech notes easing inflation and slightly tighter credit conditions."
+    full_text: "Inflation has moved closer to target, but credit spreads have widened modestly and lending standards remain important to monitor."

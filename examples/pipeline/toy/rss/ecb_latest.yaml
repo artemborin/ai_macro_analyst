@@ -1,0 +1,10 @@
+source: ecb.europa.eu
+as_of: '2026-06-05'
+item_count: 1
+items:
+  - date: '2026-06-05'
+    type: press_release
+    speaker: ECB
+    title: "Sample financial stability remarks"
+    description: "A sample ECB item flags subdued growth and contained systemic stress."
+    full_text: "Euro area growth remains subdued while systemic stress indicators are contained compared with prior episodes."

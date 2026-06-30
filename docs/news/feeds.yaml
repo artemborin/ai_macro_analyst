@@ -1,0 +1,168 @@
+feeds:
+  - id: google_news_macro_topical
+    name: Google News - macro topical risk
+    url: "https://news.google.com/rss/search?q=macro+markets+OR+recession+risk+OR+inflation+shock+OR+financial+conditions+OR+risk+appetite&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_us_growth_inflation
+    name: Google News - US growth and inflation
+    url: "https://news.google.com/rss/search?q=US+inflation+OR+CPI+OR+PCE+inflation+OR+GDP+slowdown+OR+retail+sales+markets&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_labor_consumer
+    name: Google News - labor and consumer stress
+    url: "https://news.google.com/rss/search?q=jobs+report+markets+OR+unemployment+claims+OR+consumer+spending+slowdown+OR+delinquencies+OR+credit+card+defaults&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_fed_rates_market
+    name: Google News - Fed and rates market
+    url: "https://news.google.com/rss/search?q=Fed+rate+cuts+OR+Fed+rate+hikes+OR+Treasury+yields+OR+rate+volatility+OR+bond+market+selloff&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_yield_curve
+    name: Google News - yield curve and term premium
+    url: "https://news.google.com/rss/search?q=yield+curve+OR+term+premium+OR+Treasury+auction+weak+demand+OR+bond+vigilantes+OR+long-term+yields&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_credit_market_stress
+    name: Google News - public credit market stress
+    url: "https://news.google.com/rss/search?q=high+yield+spreads+OR+credit+spreads+OR+corporate+bond+spreads+OR+credit+market+stress+OR+refinancing+wall&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 3
+    enabled: true
+
+  - id: google_news_private_credit
+    name: Google News - private credit and direct lending
+    url: "https://news.google.com/rss/search?q=private+credit+OR+direct+lending+OR+private+debt+OR+BDC+redemptions+OR+business+development+company+credit&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 3
+    enabled: true
+
+  - id: google_news_leveraged_finance
+    name: Google News - leveraged loans and CLOs
+    url: "https://news.google.com/rss/search?q=leveraged+loans+OR+CLO+market+OR+loan+defaults+OR+liability+management+exercise+OR+distressed+debt&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 3
+    enabled: true
+
+  - id: google_news_banking_funding_liquidity
+    name: Google News - banking funding and liquidity
+    url: "https://news.google.com/rss/search?q=banking+stress+OR+bank+run+OR+deposit+outflows+OR+funding+stress+OR+liquidity+crunch+OR+repo+stress&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 3
+    enabled: true
+
+  - id: google_news_commercial_real_estate
+    name: Google News - commercial real estate stress
+    url: "https://news.google.com/rss/search?q=commercial+real+estate+stress+OR+office+loan+defaults+OR+CRE+debt+maturity+OR+property+loan+distress+OR+regional+bank+CRE&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 3
+    enabled: true
+
+  - id: google_news_consumer_credit
+    name: Google News - consumer credit stress
+    url: "https://news.google.com/rss/search?q=credit+card+delinquencies+OR+auto+loan+defaults+OR+subprime+consumer+stress+OR+household+debt+delinquencies+OR+consumer+loan+losses&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_sovereign_fiscal_risk
+    name: Google News - sovereign and fiscal risk
+    url: "https://news.google.com/rss/search?q=sovereign+debt+crisis+OR+bond+market+turmoil+OR+fiscal+crisis+OR+debt+downgrade+OR+IMF+bailout+OR+currency+crisis&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_dollar_fx_funding
+    name: Google News - dollar and FX funding stress
+    url: "https://news.google.com/rss/search?q=dollar+funding+stress+OR+currency+intervention+OR+FX+volatility+OR+dollar+shortage+OR+cross-currency+basis&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_china_growth_property
+    name: Google News - China growth and property
+    url: "https://news.google.com/rss/search?q=China+growth+slowdown+OR+China+property+crisis+OR+China+stimulus+OR+China+deflation+OR+weak+China+data&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_europe_growth_fragmentation
+    name: Google News - Europe growth and fragmentation
+    url: "https://news.google.com/rss/search?q=Europe+recession+OR+eurozone+growth+slowdown+OR+Italian+bond+spreads+OR+France+bond+spread+OR+ECB+fragmentation&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_japan_boj_yen
+    name: Google News - Japan rates and yen
+    url: "https://news.google.com/rss/search?q=Bank+of+Japan+OR+BOJ+rate+hike+OR+yen+intervention+OR+JGB+yields+OR+yen+carry+trade&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_trade_tariffs_controls
+    name: Google News - trade tariffs and export controls
+    url: "https://news.google.com/rss/search?q=tariffs+OR+trade+war+OR+export+controls+OR+import+duties+OR+sanctions+markets+inflation&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_geopolitical_escalation
+    name: Google News - geopolitical escalation
+    url: "https://news.google.com/rss/search?q=geopolitical+risk+OR+military+escalation+OR+missile+attack+OR+sanctions+OR+war+risk+markets&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_oil_chokepoints
+    name: Google News - oil chokepoints
+    url: "https://news.google.com/rss/search?q=oil+supply+shock+OR+Strait+of+Hormuz+OR+Red+Sea+shipping+OR+Suez+Canal+disruption+OR+oil+tanker+attack&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 3
+    enabled: true
+
+  - id: google_news_shipping_supply_chain
+    name: Google News - shipping and supply chains
+    url: "https://news.google.com/rss/search?q=supply+chain+disruption+OR+shipping+reroutes+OR+freight+rates+surge+OR+port+strike+OR+container+shipping+disruption&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_commodities_food
+    name: Google News - commodities and food inflation
+    url: "https://news.google.com/rss/search?q=commodity+shock+OR+food+prices+surge+OR+crop+failure+OR+grain+export+ban+OR+metal+prices+surge+OR+copper+shortage&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_energy_power
+    name: Google News - energy and power markets
+    url: "https://news.google.com/rss/search?q=natural+gas+prices+OR+power+prices+surge+OR+electricity+shortage+OR+refinery+outage+OR+energy+crisis+markets&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_emerging_markets
+    name: Google News - emerging market stress
+    url: "https://news.google.com/rss/search?q=emerging+market+selloff+OR+EM+currency+crisis+OR+capital+outflows+OR+frontier+debt+default+OR+sovereign+spread+widening&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 2
+    enabled: true
+
+  - id: google_news_ai_capex_power
+    name: Google News - AI capex and power demand
+    url: "https://news.google.com/rss/search?q=AI+capex+surge+OR+data+center+power+demand+OR+AI+bubble+markets+OR+semiconductor+supply+shock+OR+power+grid+data+centers&hl=en-US&gl=US&ceid=US:en"
+    source: google_news
+    weight: 1
+    enabled: true

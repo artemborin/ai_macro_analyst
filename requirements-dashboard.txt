@@ -1,0 +1,5 @@
+dash>=2.14
+plotly>=5.18
+statsmodels>=0.14
+scipy>=1.11
+kaleido>=0.2.1

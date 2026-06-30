@@ -1,0 +1,37 @@
+id: credit_risk_off
+name: Credit Risk-Off
+type: credit
+description: Wider spreads, softer credit ETFs, and higher volatility signal weaker risk appetite.
+related_concepts:
+  - market_regime
+  - credit_liquidity
+trigger_conditions:
+  - hy_oas widening
+  - hyg falling
+  - vix rising above normal
+confirming_signals:
+  - financial_stress_index rises
+  - news themes cite credit spread stress
+credit_sectors_affected:
+  - high_yield
+  - financials
+  - leveraged_loans
+scenarios_to_generate:
+  - name: "Orderly spread widening"
+    impact_channels:
+      - lower risk appetite
+      - tighter refinancing conditions
+    affected_sectors:
+      - high_yield
+      - leveraged_loans
+  - name: "Liquidity-led risk-off"
+    impact_channels:
+      - dealer balance sheet constraints
+      - ETF outflows
+    affected_sectors:
+      - financials
+      - high_yield
+indicators_to_watch:
+  - hy_oas change_1w
+  - hyg change_1w_pct
+  - vix level

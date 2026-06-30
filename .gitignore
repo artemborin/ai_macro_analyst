@@ -1,0 +1,36 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb
+!examples/**/*.ipynb
+
+# Local agent/editor state
+.claude/
+.codex/
+AGENTS.md
+
+# Generated runtime artifacts
+/data/
+/exports/
+/logs/
+
+# Full prompt data definitions are local/generated for this repo.
+# Keep curated toy fixtures under examples/ tracked for tests and demos.
+/docs/concepts/
+/docs/narratives/
+
+# Raw fetched reference material can be regenerated and is too bulky for git.
+/docs/reference/raw/
+
+# Local scratch artifacts
+=*

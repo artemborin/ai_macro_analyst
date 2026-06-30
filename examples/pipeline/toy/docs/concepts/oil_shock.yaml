@@ -1,0 +1,23 @@
+id: oil_shock
+name: Oil Shock
+description: Toy concept describing oil-price transmission into credit spreads.
+indicators:
+  - oil_wti
+  - breakeven_5y
+  - energy_etf
+thresholds:
+  watch: oil up meaningfully over one week
+  stress: oil rise coincides with breakevens and VIX moving higher
+credit_transmission_channels:
+  input_costs:
+    description: Higher fuel and feedstock costs pressure margins.
+    most_affected:
+      - transportation
+      - chemicals
+    leading_indicator: oil_wti change_1w
+  policy_delay:
+    description: Higher inflation expectations can delay expected easing.
+    most_affected:
+      - long_duration_credit
+      - leveraged_issuers
+    leading_indicator: breakeven_5y

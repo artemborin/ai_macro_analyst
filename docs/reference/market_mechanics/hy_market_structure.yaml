@@ -1,0 +1,192 @@
+title: "US Corporate Bond Market: Structure, Dealer Constraints, and Liquidity"
+sources:
+  - name: "Bao, O'Hara, Zhou (2016): The Volcker Rule and Market-Making in Times of Stress"
+    url: "https://doi.org/10.17016/FEDS.2016.102"
+  - name: "SIFMA Quarterly Report: US Fixed Income Markets — Outstanding, 4Q25"
+    url: "https://www.sifma.org/resources/research/us-corporate-bonds-statistics/"
+  - name: "SIFMA Quarterly Report: US Fixed Income Markets — Issuance & Trading, 1Q26"
+    url: "https://www.sifma.org/resources/research/us-corporate-bonds-statistics/"
+date: timeless
+relevance: >
+  Understanding corporate bond market structure — particularly dealer
+  constraints, liquidity provision, and the IG/HY boundary — is
+  essential for interpreting credit spread signals and anticipating
+  stress dynamics.
+
+content: |
+  MARKET SIZE (SIFMA 4Q25):
+  US corporate bonds outstanding: $11.5 trillion (23.3% of total US
+  fixed income at $49.6T). Growth trajectory:
+  - 2000: $3.4T → 2007: $5.3T → 2010: $6.2T → 2015: $7.7T
+  - 2020: $9.8T (+10.1% in COVID year) → 2022: $10.4T (flat)
+  - 2024: $11.2T → 4Q25: $11.5T (+3.5% Y/Y)
+  Market has grown 3.4x since 2000.
+
+  ISSUANCE (SIFMA 1Q26):
+  1Q26 corporate issuance: $775.2B (+15.6% Y/Y, +70.3% Q/Q).
+  Issuance mix: IG 82.9%, HY 11.2%, convertible 4.8%, private
+  placement 1.2%. Sector composition: financials 42.5%, energy/power
+  13.7%, tech 13.0%.
+
+  Annual issuance: 2020 $2.4T (peak), 2022 $1.4T (trough during
+  rate hikes), 2024 $2.0T, 2025 $2.2T (+12.7% Y/Y). Weighted
+  average maturity of new issuance: ~10-11 years (1Q26: 10.2yr).
+
+  TRADING (SIFMA 1Q26):
+  Corporate bond ADV: $71.4B (+17.2% Y/Y). Trading mix: IG 58.2%,
+  HY 10.9%, private placement 24.6%, convertible 6.3%. Corporate
+  bonds are only 4.0% of total FI trading ($1,794.9B ADV), dwarfed
+  by Treasuries (71.8%) and MBS (23.1%).
+
+  ADV growth: 2002 $21B → 2008 $15.6B → 2020 $41.1B → 2025 $57.9B.
+
+  YIELD ENVIRONMENT (SIFMA 1Q26):
+  IG yield: 5.13%, HY yield: 7.59%. MOVE index: 108.3 bps.
+  Corporate defaults: 16 in 1Q26 (down from 27 in 4Q24).
+
+  VOLCKER RULE AND DEALER MARKET-MAKING (Bao, O'Hara, Zhou):
+
+  Using regulatory TRACE data with dealer identities, the authors
+  study 687 bonds by 218 firms downgraded from IG to HY (2006-2016).
+
+  Stress-time illiquidity: Post-Volcker price impact of downgraded
+  bonds (0.024) returned to crisis-era levels (0.030), reversing
+  the post-crisis improvement (0.021 → 0.015 post-Dodd Frank →
+  0.024 post-Volcker). The RELATIVE deterioration (downgraded vs
+  existing BB bonds) is statistically indistinguishable from the
+  financial crisis: Post-Volcker coefficient 0.021 (p=0.002) vs
+  Crisis coefficient 0.017 (p=0.003), difference p=0.296.
+
+  Agency trading shift: Volcker-affected dealers increased agency
+  trade share from 16.0% (post-Dodd Frank) to 22.7% (post-Volcker)
+  — pre-arranged offsetting trades with zero inventory risk. Non-
+  Volcker dealers moved in the OPPOSITE direction (33.1% → 29.4%).
+  Regression: Volcker dealer post-Volcker coefficient 0.133
+  (p=0.000), non-Volcker dealers: insignificant.
+
+  Capital commitment collapse: Volcker-affected dealers reduced
+  time-weighted capital commitment by $20,128 per bond (p=0.000)
+  vs pre-crisis baseline. This is MULTIPLES of their normal $6M
+  average commitment in BB bonds. Non-Volcker dealers INCREASED
+  commitment by $2,132 — a tiny fraction of the lost capacity.
+  R-squared = 0.472 for Volcker-affected dealers.
+
+  Market share shift: Volcker-affected share of dealer-customer
+  volume fell from 93.4% (pre-crisis) to 76.3% (post-Volcker).
+  Non-Volcker share quadrupled from 6.6% to 23.7%. But this
+  substitution is FAR from complete in dollar terms.
+
+  NOT explained by Basel III/CCAR: Dealers who PASSED CCAR tests
+  showed a LARGER decline in capital commitment ($4,500) than those
+  who failed ($2,600). "Hoarding capital to pass the CCAR test is
+  thus not supported as an explanation."
+
+  STRUCTURAL ILLIQUIDITY OF CORPORATE BONDS:
+  "The average half-life of order imbalance in equities is three
+  days, for investment grade corporate bonds it is roughly two
+  weeks" (Duffie 2012, cited in Bao et al.). Inventory-based
+  Volcker compliance metrics (turnover, aging) are structurally
+  ill-suited to bond markets. Trades exceeding limits require
+  "demonstrable analysis and approval" — meaning dealers "will find
+  it particularly difficult to respond to large sells in the market."
+
+  IG/HY BOUNDARY DYNAMICS:
+  Insurance companies face NAIC capital charge jumps from 1.3%
+  (NAIC2/BBB) to 4.6% (NAIC3/BB) upon downgrade, plus 20%
+  portfolio limits on speculative grade. Monthly turnover of
+  downgraded bonds: ~40% post-Volcker vs ~9% for existing BB bonds
+  — confirming forced selling concentrates at the IG/HY boundary.
+
+key_claims:
+  - claim: "Post-Volcker stress-time bond illiquidity is statistically indistinguishable from the financial crisis"
+    evidence: >
+      Bao et al. Table 4: Post-Volcker PriceImpactDiff coefficient
+      0.021 (p=0.002) vs Crisis 0.017 (p=0.003). Difference test
+      p=0.296 (not significant). Control bonds (existing BB) show
+      flat liquidity across periods (0.008), confirming deterioration
+      is specific to stressed bonds. N=687, SE clustered at firm level.
+    conditions: >
+      Identification uses IG→HY downgrade events as stress episodes.
+      Captures only post-implementation effects; anticipation effects
+      could make the full Volcker impact larger.
+
+  - claim: "Volcker-affected dealers' capital commitment fell by $20M per bond — multiples of normal levels"
+    evidence: >
+      Bao et al. Table 9: Post-Volcker coefficient -20,128 (p=0.000)
+      for Volcker-affected dealers. Average normal-time commitment in
+      BB bonds is $6M. Non-Volcker offset: +$2,132 (p=0.000) — too
+      small to replace lost capacity. R-squared 0.472.
+    conditions: >
+      The high R-squared suggests period dummies explain nearly half
+      of dealer behavior variation. Non-Volcker dealers stepping in
+      provides <11% of the lost Volcker dealer capacity.
+
+  - claim: "US corporate bond market reached $11.5T outstanding with $71.4B daily trading"
+    evidence: >
+      SIFMA 4Q25: $11,549.8B outstanding (+3.5% Y/Y). SIFMA 1Q26:
+      ADV $71.4B (+17.2% Y/Y). Issuance mix: IG 82.9%, HY 11.2%.
+    conditions: >
+      Corporate bonds are only 4.0% of total FI ADV despite being
+      23.3% of outstanding — structural illiquidity relative to
+      Treasuries and MBS.
+
+  - claim: "Insurance regulatory cliffs at the IG/HY boundary drive forced selling around downgrades"
+    evidence: >
+      Bao et al.: NAIC capital charges jump from 1.3% (BBB) to 4.6%
+      (BB), with a 20% portfolio limit on speculative grade. Downgraded
+      bond monthly turnover is ~40% vs ~9% for existing BB bonds.
+    conditions: >
+      The fallen angel mechanism creates a concentrated selling
+      event precisely when stressed bonds are least liquid.
+
+applications:
+  - concept: credit_liquidity
+    how: >
+      Dealer capital commitment data and agency trade proportions are
+      structural liquidity indicators. Rising agency trade share signals
+      declining willingness to warehouse risk. The 4% ADV/outstanding
+      ratio for corporates vs Treasuries confirms credit markets are
+      structurally less liquid than rates markets.
+
+  - concept: market_regime
+    how: >
+      Issuance mix (IG vs HY share) and issuance pace are regime
+      indicators. Record issuance = risk-on absorption. Issuance
+      shutdown = market stress. 1Q26 issuance of $775B was the
+      largest since 2Q20 (post-COVID reopening).
+
+  - narrative: financial_contagion
+    how: >
+      The IG/HY boundary is the primary contagion channel from
+      ratings migration to HY market stress. A fallen angel surge
+      overwhelms reduced dealer absorption capacity. Post-Volcker
+      structural fragility amplifies this: Volcker dealers cannot
+      commit capital to absorb forced selling, and non-Volcker
+      dealers provide only partial replacement.
+
+  - concept: refinancing_window
+    how: >
+      Weighted average new issue maturity (~10yr) and annual issuance
+      volume ($2.2T in 2025) determine how quickly the maturity wall
+      is pushed out. HY issuance at only 11.2% of total means HY
+      borrowers have narrower refinancing windows than IG.
+
+diagnostic_signals:
+  structural_liquidity:
+    - "Dealer agency trade proportion (rising = less capital commitment)"
+    - "Volcker vs non-Volcker dealer market share in customer trades"
+    - "IG transaction costs (30bps normal, >60bps stress, >90bps crisis)"
+    - "ETF NAV discounts (>3% signals market dysfunction)"
+    - "Bond-CDS basis (widening = cash bond illiquidity, not credit risk)"
+
+  market_activity:
+    - "SIFMA corporate bond ADV ($71.4B as of 1Q26)"
+    - "New issuance pace and IG/HY mix"
+    - "Weighted average maturity of new issuance"
+    - "Corporate default count (quarterly)"
+
+  stress_indicators:
+    - "Fallen angel volume (IG→HY downgrades)"
+    - "Downgraded bond turnover vs existing BB turnover"
+    - "Insurance company forced selling around rating boundary"
+    - "MOVE index (bond market volatility, 108.3 bps as of 1Q26)"

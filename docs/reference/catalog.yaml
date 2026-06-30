@@ -1,0 +1,379 @@
+title: Reference Corpus Catalog
+description: >
+  Specific documents to collect for the static reference corpus.
+  Ordered by priority within each category. All Tier 1 items are
+  freely available and should be collected first.
+
+frameworks:
+  tier_1:
+    - id: fed_monetary_transmission
+      title: "The Federal Reserve's Framework for Monetary Policy Transmission"
+      source: Federal Reserve
+      url: "https://www.federalreserve.gov/monetarypolicy/2020-01-mpr-part2.htm"
+      why: >
+        Defines the official channels through which rate changes affect
+        financial conditions, credit availability, and economic activity.
+        The system's regime classification should align with these channels.
+
+    - id: bis_credit_gap
+      title: "The credit-to-GDP gap and countercyclical capital buffers"
+      source: BIS
+      url: "https://www.bis.org/publ/qtrpdf/r_qt1009h.htm"
+      why: >
+        BIS credit gap is the best-validated early warning indicator for
+        credit cycle positioning. Defines how to measure credit excess
+        relative to trend — directly relevant for regime classification.
+
+    - id: bis_dollar_funding
+      title: "Dollar funding and global dollar credit"
+      source: BIS (Shin, 2012-2019 series)
+      url: "https://www.bis.org/speeches/sp190606.htm"
+      why: >
+        Explains how USD funding conditions propagate globally through
+        cross-border bank lending and bond markets. Critical for
+        understanding why DXY strength tightens global credit conditions.
+
+    - id: gilchrist_zakrajsek_credit_spreads
+      title: "Credit Spreads and Business Cycle Fluctuations"
+      source: Gilchrist & Zakrajšek (AER, 2012)
+      url: "https://www.aeaweb.org/articles?id=10.1257/aer.102.4.1692"
+      why: >
+        Decomposes credit spreads into default risk and excess bond premium.
+        The excess bond premium (non-default component) predicts real activity.
+        This decomposition should inform how the system interprets spread moves.
+
+    - id: adrian_shin_liquidity
+      title: "Liquidity and Leverage"
+      source: Adrian & Shin (Journal of Financial Intermediation, 2010)
+      url: "https://www.sciencedirect.com/science/article/pii/S1042957308000764"
+      why: >
+        Shows that financial intermediary balance sheet capacity drives
+        credit conditions. When broker-dealer leverage contracts, credit
+        tightens regardless of central bank policy. Links VIX to funding.
+
+    - id: fed_financial_conditions_index
+      title: "Financial Conditions Indexes: A Fresh Look after the Financial Crisis"
+      source: Chicago Fed (Brave & Butters, 2011)
+      url: "https://www.chicagofed.org/publications/working-papers/2011/wp-22"
+      why: >
+        Methodology behind financial conditions indices. Explains what
+        these indices capture and what they miss. The system uses STLFSI2 —
+        this paper explains what drives it.
+
+  tier_2:
+    - id: merton_structural_credit
+      title: "On the Pricing of Corporate Debt (Merton, 1974)"
+      source: Merton (Journal of Finance)
+      why: >
+        Foundation of structural credit models. Explains why equity vol,
+        leverage, and asset values drive credit spreads mechanically.
+        Useful for understanding spread-equity relationships.
+
+    - id: brunnermeier_liquidity_spirals
+      title: "Market Liquidity and Funding Liquidity"
+      source: Brunnermeier & Pedersen (RFS, 2009)
+      why: >
+        Explains liquidity spirals — how market liquidity and funding
+        liquidity reinforce each other in stress. Critical for
+        understanding why credit stress can be self-reinforcing.
+
+    - id: rey_global_financial_cycle
+      title: "Dilemma not Trilemma: The Global Financial Cycle"
+      source: Rey (2013, Jackson Hole)
+      why: >
+        Shows that global financial conditions are driven by a single
+        factor correlated with VIX. Important for understanding why
+        US credit conditions affect and are affected by global risk appetite.
+
+episodes:
+  tier_1:
+    - id: covid_march_2020
+      title: "March 2020 Credit Market Crash and Fed Intervention"
+      sources:
+        - "Fed emergency actions timeline: federalreserve.gov/funding-credit-liquidity-and-loan-facilities.htm"
+        - "BIS Bulletin No. 6: Leverage and margin spirals in fixed income markets"
+        - "Falato et al. (2020): Financial Fragility in the COVID-19 Crisis"
+      why: >
+        Most important modern episode for credit macro analysis. Demonstrates:
+        speed of credit deterioration (HY OAS 3.5→11 in 3 weeks), role of
+        ETF-bond basis, CLO/loan market dysfunction, and power of policy
+        backstop. Every transmission channel in the system was activated.
+
+    - id: tightening_cycle_2022_2023
+      title: "2022-2023 Fed Tightening Cycle and Credit Market Response"
+      sources:
+        - "FOMC statements and SEP projections 2022-2023"
+        - "Fed Financial Stability Reports 2022-2023"
+      why: >
+        Most relevant recent episode. Tests how credit markets absorb
+        fastest tightening in 40 years. Key puzzle: why didn't HY blow up?
+        Answer involves corporate deleveraging, maturity extension, and
+        strong earnings. System needs to understand why tight policy doesn't
+        always mean credit stress.
+
+    - id: energy_china_2015_2016
+      title: "2015-2016 Energy/China Scare"
+      sources:
+        - "IMF Global Financial Stability Report, April 2016"
+        - "BIS Quarterly Review, March 2016: Uneasy calm"
+      why: >
+        Sector-specific credit stress (energy HY default wave) that
+        threatened broader contagion but didn't fully propagate. Shows
+        how commodity shocks transmit to credit through the energy sector
+        and tests contagion boundaries.
+
+    - id: taper_tantrum_2013
+      title: "2013 Taper Tantrum"
+      sources:
+        - "Fed: 'Taper Tantrum' or 'Taper Truths'? (Liberty Street Economics)"
+        - "BIS Annual Report, June 2014, Chapter III"
+      why: >
+        First modern episode of rates repricing driven by central bank
+        communication. Credit impact was moderate in DM but severe in EM.
+        Shows how rates narratives transmit to credit differently by
+        market segment.
+
+    - id: tariff_shock_2025
+      title: "April 2025 Tariff Shock"
+      sources:
+        - "Real-time FRED data from system snapshots"
+        - "BIS Bulletin on trade policy uncertainty and financial markets"
+      why: >
+        Live episode already captured in system data. Trade/policy shock
+        that hit credit through growth expectations, not funding.
+        VIX→47, oil→$61 on demand destruction fear, HY OAS moderate widening.
+
+  tier_2:
+    - id: gfc_2008_2009
+      title: "Global Financial Crisis 2008-2009"
+      sources:
+        - "Gorton (2012): Misunderstanding Financial Crises"
+        - "Brunnermeier (2009): Deciphering the Liquidity and Credit Crunch"
+        - "Fed Financial Crisis Timeline: federalreservehistory.org"
+      why: >
+        Tail risk calibration. HY OAS hit 20+, IG hit 6+, money markets
+        froze. The system needs this as an upper bound for stress scenarios.
+        But the GFC was a banking/housing crisis — different mechanism
+        than most scenarios the system will evaluate.
+
+    - id: svb_march_2023
+      title: "SVB/Regional Bank Stress (March 2023)"
+      sources:
+        - "Fed Report on SVB Supervision (April 2023)"
+        - "FDIC/Fed/OCC Joint Statement on SVB intervention"
+      why: >
+        Sector-contained stress event. Shows how banking-specific risk
+        can stay contained if systemic channels (interbank lending, money
+        markets) are firewalled. Credit impact was limited outside financials.
+
+    - id: repo_crisis_2019
+      title: "September 2019 Repo Market Stress"
+      sources:
+        - "BIS Quarterly Review, December 2019: September stress in dollar repo markets"
+        - "NY Fed: Repo market events and the response"
+      why: >
+        Plumbing crisis that didn't propagate to credit but could have.
+        Shows importance of reserve scarcity, dealer balance sheet capacity,
+        and Fed intervention mechanics. Relevant for liquidity regime.
+
+    - id: cre_stress_2023_2024
+      title: "Commercial Real Estate Stress and Banking Sector Exposure (2023-2024)"
+      sources:
+        - "Fed Financial Stability Report, November 2023 — CRE section"
+        - "FDIC Quarterly Banking Profile — CRE concentration data"
+      why: >
+        Documents post-COVID CRE deterioration: office vacancy records,
+        CRE transaction volume collapse, regional bank CRE exposure, and
+        CMBS stress. Primary reference for the cre_stress sub-type of
+        rate_leverage_squeeze. Shows how CRE stress can simmer without
+        becoming systemic when the banking system is otherwise healthy.
+
+central_banks:
+  tier_1:
+    - id: fomc_statement_decoder
+      title: "How to Read FOMC Statements: Key Phrases and Their Meaning"
+      source: Synthesized from Fed communication research
+      why: >
+        The system processes Fed statements. It needs a codebook for
+        what specific phrases mean in FOMC-speak (e.g., "patient" =
+        on hold, "data-dependent" = hawkish lean, "prepared to adjust" =
+        easing bias). This should be built from actual statement evolution.
+
+    - id: fed_reaction_function
+      title: "The Fed's Reaction Function: What Data Moves Policy"
+      sources:
+        - "Various Fed speeches on dual mandate"
+        - "Taylor Rule literature"
+        - "Clarida (2020): The Federal Reserve's New Framework"
+      why: >
+        Maps which data releases (NFP, CPI, PCE core, financial conditions)
+        actually shift Fed policy expectations, and with what sensitivity.
+        The system's narrative triggers for rates should align with this.
+
+    - id: qt_mechanics
+      title: "Quantitative Tightening: Mechanics and Market Impact"
+      sources:
+        - "Fed: Plans for Reducing the Size of the Federal Reserve's Balance Sheet"
+        - "Joseph Wang (Fed Guy): QT and reserve draining mechanics"
+      why: >
+        QT affects credit through reserve draining → bank balance sheet
+        contraction → reduced dealer intermediation capacity → wider
+        bid-ask spreads and higher credit risk premium. The system needs
+        to track QT pace as a liquidity input.
+
+    - id: ecb_fragmentation
+      title: "ECB Anti-Fragmentation and TPI"
+      sources:
+        - "ECB: Transmission Protection Instrument (TPI) press release"
+        - "ECB speeches on monetary policy transmission"
+      why: >
+        ECB's unique challenge: preventing sovereign spread blowout while
+        tightening. TPI acts as a credit backstop for European sovereign/
+        corporate credit. Relevant for ecb_easing narrative and European
+        credit regime.
+
+  tier_2:
+    - id: forward_guidance_effectiveness
+      title: "Forward Guidance at the Zero Lower Bound"
+      sources:
+        - "Campbell et al. (2012): Macroeconomic Effects of Forward Guidance"
+        - "Del Negro et al. (2015): Forward Guidance Puzzle"
+      why: >
+        Explains when forward guidance works and when it doesn't.
+        Important for calibrating how much weight to put on Fed
+        language vs. market pricing when they diverge.
+
+    - id: boj_ycc
+      title: "Bank of Japan Yield Curve Control: Design and Spillovers"
+      sources:
+        - "BOJ monetary policy framework documents"
+        - "BIS Working Papers on YCC spillovers"
+      why: >
+        BOJ YCC exit/adjustment affects global rates through Treasury
+        market (Japanese investor repatriation). Secondary driver for
+        US rates narratives.
+
+market_mechanics:
+  tier_1:
+    - id: hy_market_structure
+      title: "US High Yield Bond Market: Structure, Participants, and Dynamics"
+      source: Synthesized from SIFMA, Fed, and market structure research
+      why: >
+        The system targets HY credit. It needs to understand: who buys HY
+        (mutual funds, CLOs, insurance, pensions), how bonds trade (OTC,
+        dealer-mediated), what drives technicals (fund flows, new issuance,
+        maturity wall), and how this market differs from equities.
+
+    - id: etf_bond_basis
+      title: "Credit ETF-Bond Basis and Its Implications"
+      sources:
+        - "Pan & Zeng (2019): ETF arbitrage and market quality"
+        - "Various BIS/Fed papers on ETF-bond dynamics"
+      why: >
+        The system uses HYG/LQD as real-time proxies for credit spreads.
+        These ETFs can diverge from NAV during stress (March 2020: HYG
+        traded at 5% discount to NAV). The system needs to know when
+        ETF signals are reliable and when they're distorted.
+
+    - id: refinancing_wall
+      title: "The HY Maturity Wall: Mechanics and Market Impact"
+      source: Synthesized from rating agency and market research
+      why: >
+        Directly feeds the refinancing_window concept. Explains how
+        the concentration of debt maturities creates refinancing pressure,
+        how issuers manage maturity profiles, and when the wall becomes
+        a systemic risk vs. a normal market function.
+
+    - id: clo_mechanics
+      title: "CLO Market: Structure, Flows, and Credit Implications"
+      sources:
+        - "Cordell et al. (2012): Collateral Damage: Sizing and Assessing the Subprime CDO Crisis"
+        - "LCD/PitchBook CLO primers"
+      why: >
+        CLOs are the largest buyer of leveraged loans and a major buyer
+        of HY bonds. CLO formation pace drives demand for credit assets.
+        When CLO issuance slows, leveraged loan spreads widen first,
+        then HY follows. Critical demand-side driver.
+
+    - id: credit_fund_flows
+      title: "Fund Flow Dynamics in Credit Markets"
+      sources:
+        - "Goldstein et al. (2017): Investor flows and fragility in corporate bond funds"
+        - "EPFR methodology documentation"
+      why: >
+        Open-end fund flows create procyclical pressure in credit markets
+        (outflows → forced selling → wider spreads → more outflows).
+        This is the primary amplification mechanism in credit stress events.
+
+  tier_2:
+    - id: fallen_angel_mechanics
+      title: "Fallen Angels: Mechanics and Market Impact of Rating Downgrades"
+      sources:
+        - "Ambrose et al. (2020): Fallen angel bonds"
+        - "Rating agency transition matrices"
+      why: >
+        When issuers are downgraded from IG to HY, forced selling by
+        IG-mandated funds creates spread dislocation. Large fallen angel
+        waves (like March 2020) can overwhelm HY market absorption
+        capacity. Important tail risk for credit regime.
+
+    - id: dealer_balance_sheet
+      title: "Post-GFC Dealer Balance Sheet Constraints"
+      sources:
+        - "Adrian et al.: Dealer Balance Sheet Capacity and Market Liquidity"
+        - "BIS on market-making in fixed income"
+      why: >
+        Post-Volcker Rule/Basel III, dealers hold less credit inventory.
+        This means credit markets are structurally less liquid than
+        pre-2008, and stress episodes can be more volatile. Affects
+        calibration of how fast spreads can move.
+
+    - id: clo_leveraged_loan_nexus
+      title: "CLO-Leveraged Loan Market Dynamics and Stress Amplification"
+      sources:
+        - "Fed Financial Stability Report — leveraged lending sections"
+        - "BIS Working Paper: 'Leveraged loans and CLOs' (2019)"
+      why: >
+        CLOs buy ~60% of leveraged loans. CLO overcollateralization tests
+        create forced-selling dynamics when defaults rise. This amplification
+        channel is the primary mechanism through which LBO-level stress
+        transmits to broader credit spreads. Essential for calibrating
+        lbo_squeeze severity in rate_leverage_squeeze narrative.
+
+    - id: mreit_mechanics
+      title: "Mortgage REIT Business Model: Leverage, Duration, and Margin Dynamics"
+      sources:
+        - "Fed working papers on non-bank financial intermediation"
+        - "SEC/FSOC reports on leveraged non-bank mortgage entities"
+      why: >
+        mREITs are leveraged duration bets with repo funding (typically
+        5-8x leverage). Their stress during rate shocks (2013, 2020, 2022)
+        provides calibration for mortgage_reit_stress sub-type. Understanding
+        their hedging practices explains when rate moves overwhelm risk
+        management.
+
+reserve_currency_and_dollar_system:
+  tier_1:
+    - id: eichengreen_exorbitant_privilege
+      title: "Exorbitant Privilege: The Rise and Fall of the Dollar"
+      source: Eichengreen (2011, updated 2019)
+      url: "https://global.oup.com/academic/product/exorbitant-privilege-9780199753789"
+      why: >
+        Definitive academic treatment of reserve currency dynamics and
+        what it would take for the dollar to lose dominance. Argues
+        that transitions are slow and require viable alternatives, but
+        that the dollar's share can erode meaningfully even without
+        full replacement. Essential framing for the dedollarisation
+        narrative — calibrates what is realistic vs. hyperbolic.
+
+    - id: imf_cofer_reserve_composition
+      title: "Currency Composition of Official Foreign Exchange Reserves (COFER)"
+      source: IMF
+      url: "https://data.imf.org/regular.aspx?key=41175"
+      why: >
+        Primary data source for tracking actual reserve diversification.
+        USD share declined from ~72% (2000) to ~58% (2024). Quarterly
+        data with lag, but the only authoritative measure of global
+        reserve allocation. Complements the BIS dollar funding work
+        (bis_dollar_funding) by measuring the stock of reserve holdings
+        rather than the flow of dollar credit.

@@ -1,0 +1,745 @@
+rules:
+  - id: inflation_shock
+    enabled: true
+    topic: inflation_regime
+    priority: 4
+    include_terms:
+      - inflation shock
+      - CPI surprise
+      - PCE inflation surprise
+      - inflation reaccelerates
+      - inflation expectations rise
+      - sticky inflation
+      - wage inflation
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - inflation
+      - rates
+      - risk_appetite
+    affected_sectors:
+      - high_yield
+      - consumer_discretionary
+      - retail
+      - housing
+    rationale: >
+      Inflation surprises can reprice the rates path and affect credit spreads
+      through discount rates, margins, and household real income.
+
+  - id: growth_slowdown
+    enabled: true
+    topic: growth_risk
+    priority: 4
+    include_terms:
+      - recession risk
+      - growth slowdown
+      - GDP slowdown
+      - weak GDP
+      - retail sales slump
+      - consumer spending slowdown
+      - earnings recession
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - growth
+      - risk_appetite
+      - defaults
+    affected_sectors:
+      - high_yield
+      - consumer_discretionary
+      - retail
+      - industrials
+    rationale: >
+      Growth disappointments change default expectations and demand outlooks
+      across cyclical credit sectors.
+
+  - id: labor_consumer_stress
+    enabled: true
+    topic: consumer_credit_stress
+    priority: 4
+    include_terms:
+      - unemployment claims rise
+      - jobless claims rise
+      - layoffs surge
+      - credit card delinquencies
+      - auto loan defaults
+      - household debt delinquencies
+      - consumer loan losses
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - growth
+      - defaults
+      - credit_availability
+    affected_sectors:
+      - consumer_discretionary
+      - retail
+      - autos
+      - banks
+    rationale: >
+      Labor weakness and consumer delinquency trends can lead spread widening
+      in consumer-exposed and lender-exposed credits.
+
+  - id: fed_rates_repricing
+    enabled: true
+    topic: rates_expectations
+    priority: 4
+    include_terms:
+      - rate cuts delayed
+      - rate cut bets fade
+      - higher for longer
+      - bond market selloff
+      - rate volatility
+      - Fed repricing
+      - Treasury yields jump
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - rates
+      - financial_conditions
+      - refinancing
+    affected_sectors:
+      - high_yield
+      - real_estate
+      - utilities
+      - telecom
+    rationale: >
+      Rates repricing affects credit through refinancing costs, risk-free
+      yields, and market risk appetite.
+
+  - id: treasury_market_stress
+    enabled: true
+    topic: treasury_market_stress
+    priority: 4
+    include_terms:
+      - weak Treasury auction
+      - Treasury auction tail
+      - term premium
+      - bond vigilantes
+      - yield curve steepens
+      - long-term yields surge
+      - Treasury market liquidity
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - rates
+      - liquidity
+      - financial_conditions
+    affected_sectors:
+      - high_yield
+      - investment_grade
+      - banks
+      - real_estate
+    rationale: >
+      Treasury-market stress or term-premium shocks can tighten financial
+      conditions even without a change in central-bank policy.
+
+  - id: credit_spread_stress
+    enabled: true
+    topic: credit_market_regime
+    priority: 5
+    include_terms:
+      - high yield spreads widen
+      - high-yield spreads widen
+      - credit spreads widen
+      - corporate bond selloff
+      - credit market stress
+      - refinancing wall
+      - fallen angel risk
+      - default risk rises
+    exclude_terms: []
+    impact_channels:
+      - credit_spreads
+      - refinancing
+      - liquidity
+    affected_sectors:
+      - high_yield
+      - leveraged_finance
+      - real_estate
+      - telecom
+    rationale: >
+      Direct public credit-market stress is immediately relevant to the macro
+      context consumed by the HY credit signal repo.
+
+  - id: private_credit_stress
+    enabled: true
+    topic: private_credit_stress
+    priority: 5
+    required_terms:
+      - private credit
+    include_terms:
+      - withdrawal requests
+      - redemption requests
+      - redemption cap
+      - caps withdrawals
+      - outflows
+      - fundraising slows
+      - issuance falls
+      - dealmaking slows
+      - markdowns
+      - non-accrual
+      - liquidity strain
+      - credit stress
+      - fund stress
+      - portfolio stress
+    exclude_terms:
+      - sponsored
+    impact_channels:
+      - credit_availability
+      - refinancing
+      - liquidity
+      - risk_appetite
+    affected_sectors:
+      - leveraged_finance
+      - private_credit
+      - business_development_companies
+      - middle_market
+    rationale: >
+      Private credit is now a major refinancing and leverage channel. Stress,
+      redemption pressure, markdowns, or deal-flow slowdowns can affect credit
+      availability before public spreads fully react.
+
+  - id: direct_lending_stress
+    enabled: true
+    topic: private_credit_stress
+    priority: 5
+    required_terms:
+      - direct lending
+    include_terms:
+      - withdrawal requests
+      - redemption requests
+      - issuance falls
+      - fundraising slows
+      - dealmaking slows
+      - defaults
+      - losses
+      - markdowns
+      - credit stress
+      - portfolio stress
+      - liquidity strain
+    exclude_terms:
+      - sponsored
+    impact_channels:
+      - credit_availability
+      - refinancing
+      - liquidity
+    affected_sectors:
+      - leveraged_finance
+      - private_credit
+      - middle_market
+    rationale: >
+      Direct lending is a core private-credit channel for middle-market
+      borrowers and can transmit stress through refinancing availability.
+
+  - id: bdc_stress
+    enabled: true
+    topic: private_credit_stress
+    priority: 4
+    include_terms:
+      - BDC losses
+      - BDC redemptions
+      - BDC markdowns
+      - business development company losses
+      - business development company redemptions
+      - business development company markdowns
+      - non-accruals rise
+    exclude_terms:
+      - sponsored
+    impact_channels:
+      - credit_availability
+      - liquidity
+      - defaults
+    affected_sectors:
+      - business_development_companies
+      - private_credit
+      - middle_market
+    rationale: >
+      BDC stress is a listed-market window into private-credit portfolio
+      quality, lender liquidity, and middle-market borrower health.
+
+  - id: private_credit_activity
+    enabled: true
+    topic: private_credit_activity
+    priority: 2
+    required_terms:
+      - private credit
+    include_terms:
+      - crossroads
+      - maturing industry
+      - bond sales
+      - investors buying debt
+      - hot asset
+      - liquidity matter
+      - fundraising
+      - issuance
+      - reprieve
+      - alternatives
+    exclude_terms:
+      - sponsored
+    impact_channels:
+      - credit_availability
+      - refinancing
+      - risk_appetite
+    affected_sectors:
+      - leveraged_finance
+      - private_credit
+      - middle_market
+    rationale: >
+      Non-stress private-credit coverage can still matter as a watch-list
+      signal because the market is an important source of financing for
+      leveraged and middle-market borrowers.
+
+  - id: leveraged_loan_stress
+    enabled: true
+    topic: leveraged_finance_stress
+    priority: 5
+    include_terms:
+      - leveraged loan stress
+      - leveraged loan defaults
+      - loan defaults rise
+      - liability management exercise
+      - distressed exchange
+      - amend and extend
+      - covenant breach
+      - loan prices fall
+    exclude_terms: []
+    impact_channels:
+      - credit_spreads
+      - refinancing
+      - defaults
+    affected_sectors:
+      - leveraged_finance
+      - high_yield
+      - private_equity
+      - middle_market
+    rationale: >
+      Leveraged loan stress is closely linked to HY refinancing risk, CLO
+      demand, private equity exits, and default-cycle dynamics.
+
+  - id: clo_stress
+    enabled: true
+    topic: leveraged_finance_stress
+    priority: 4
+    required_terms:
+      - CLO
+    include_terms:
+      - downgrades
+      - defaults
+      - stress
+      - spread widening
+      - issuance slows
+      - equity tranche losses
+      - loan collateral deterioration
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - credit_availability
+      - liquidity
+      - refinancing
+    affected_sectors:
+      - leveraged_finance
+      - high_yield
+      - private_equity
+    rationale: >
+      CLO demand and portfolio quality are important transmission channels
+      between loan markets, HY spreads, and refinancing windows.
+
+  - id: banking_liquidity_stress
+    enabled: true
+    topic: financial_stress
+    priority: 5
+    include_terms:
+      - bank run
+      - banking stress
+      - funding stress
+      - liquidity crunch
+      - deposit outflows
+      - emergency lending
+      - repo stress
+      - interbank stress
+    exclude_terms: []
+    impact_channels:
+      - liquidity
+      - credit_availability
+      - risk_appetite
+    affected_sectors:
+      - banks
+      - real_estate
+      - leveraged_finance
+      - regional_banks
+    rationale: >
+      Banking and funding stress can close refinancing windows and push credit
+      spreads wider before official data deteriorates.
+
+  - id: commercial_real_estate_stress
+    enabled: true
+    topic: real_estate_credit_stress
+    priority: 4
+    include_terms:
+      - commercial real estate stress
+      - office loan defaults
+      - CRE debt maturity
+      - property loan distress
+      - commercial mortgage defaults
+      - regional bank CRE
+      - office vacancy stress
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - credit_losses
+      - bank_capital
+      - refinancing
+    affected_sectors:
+      - real_estate
+      - regional_banks
+      - commercial_mortgage
+      - office_reits
+    rationale: >
+      CRE stress can transmit through regional-bank losses, refinancing
+      failures, and property-linked credit weakness.
+
+  - id: sovereign_stress
+    enabled: true
+    topic: sovereign_risk
+    priority: 4
+    include_terms:
+      - sovereign debt crisis
+      - bond market turmoil
+      - currency crisis
+      - IMF bailout
+      - debt restructuring
+      - debt downgrade
+      - fiscal crisis
+      - sovereign spread widening
+    exclude_terms: []
+    impact_channels:
+      - dollar_funding
+      - risk_appetite
+      - em_credit
+    affected_sectors:
+      - emerging_markets
+      - banks
+      - commodities
+    rationale: >
+      Sovereign stress can spill into dollar funding, EM credit, and global
+      risk appetite.
+
+  - id: dollar_funding_stress
+    enabled: true
+    topic: dollar_funding_stress
+    priority: 4
+    include_terms:
+      - dollar funding stress
+      - dollar shortage
+      - cross-currency basis
+      - FX swap stress
+      - currency intervention
+      - FX volatility
+      - dollar squeeze
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - dollar_funding
+      - liquidity
+      - risk_appetite
+    affected_sectors:
+      - emerging_markets
+      - banks
+      - commodities
+      - exporters
+    rationale: >
+      Dollar funding or FX stress can tighten global credit conditions,
+      especially for EM borrowers and globally funded financial institutions.
+
+  - id: china_growth_stress
+    enabled: true
+    topic: global_growth
+    priority: 4
+    include_terms:
+      - China slowdown
+      - China property crisis
+      - China stimulus
+      - weak China data
+      - China deflation
+      - developer default
+      - property sales slump
+    exclude_terms: []
+    impact_channels:
+      - global_growth
+      - commodities
+      - risk_appetite
+    affected_sectors:
+      - metals_mining
+      - energy
+      - autos
+      - luxury
+    rationale: >
+      China growth stress matters for global demand, commodity prices, and
+      credit sentiment in cyclical sectors.
+
+  - id: europe_fragmentation_stress
+    enabled: true
+    topic: europe_fragmentation
+    priority: 4
+    include_terms:
+      - Italian bond spreads
+      - France bond spread
+      - eurozone fragmentation
+      - ECB fragmentation
+      - eurozone recession
+      - Europe recession
+      - peripheral spreads widen
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - rates
+      - sovereign_risk
+      - risk_appetite
+    affected_sectors:
+      - european_banks
+      - sovereigns
+      - exporters
+      - industrials
+    rationale: >
+      Euro-area fragmentation or recession risk can affect global credit via
+      bank exposures, sovereign spreads, and risk appetite.
+
+  - id: japan_yen_carry_unwind
+    enabled: true
+    topic: global_rates_liquidity
+    priority: 3
+    include_terms:
+      - BOJ rate hike
+      - Bank of Japan rate hike
+      - yen carry trade
+      - carry trade unwind
+      - yen intervention
+      - JGB yields surge
+      - Japan bond yields
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - global_liquidity
+      - rates
+      - risk_appetite
+    affected_sectors:
+      - high_yield
+      - emerging_markets
+      - banks
+      - exporters
+    rationale: >
+      Japan rate and yen shocks can affect global duration, carry trades, and
+      cross-border risk appetite.
+
+  - id: tariff_escalation
+    enabled: true
+    topic: trade_policy_shock
+    priority: 4
+    include_terms:
+      - new tariffs
+      - tariff escalation
+      - trade war
+      - import duties
+      - export controls
+      - sanctions package
+      - export ban
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - goods_inflation
+      - growth
+      - margins
+      - risk_appetite
+    affected_sectors:
+      - autos
+      - retail
+      - technology
+      - industrials
+    rationale: >
+      Trade restrictions can tighten financial conditions through weaker risk
+      appetite, higher goods prices, and sector-specific margin pressure.
+
+  - id: geopolitical_escalation
+    enabled: true
+    topic: geopolitical_risk
+    priority: 4
+    include_terms:
+      - military escalation
+      - missile attack
+      - drone attack
+      - sanctions escalation
+      - war risk
+      - ceasefire collapses
+      - border conflict
+      - shipping attacked
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - risk_appetite
+      - commodities
+      - inflation
+    affected_sectors:
+      - energy
+      - airlines
+      - transportation
+      - defense
+    rationale: >
+      Geopolitical escalation can move risk appetite directly and can also
+      transmit through commodity prices, shipping routes, and inflation.
+
+  - id: strait_of_hormuz
+    enabled: true
+    topic: geopolitical_oil_shock
+    priority: 5
+    include_terms:
+      - strait of hormuz
+      - hormuz strait
+      - strip of hormuz
+      - iran oil transit
+      - gulf oil shipping
+      - oil tanker attack
+    exclude_terms: []
+    impact_channels:
+      - oil_supply
+      - inflation
+      - rates
+      - credit_risk
+    affected_sectors:
+      - energy
+      - airlines
+      - transportation
+      - chemicals
+    rationale: >
+      Disruption or escalation near the Strait of Hormuz can quickly reprice
+      oil supply risk, inflation expectations, rates, and credit spreads.
+
+  - id: red_sea_shipping
+    enabled: true
+    topic: trade_disruption
+    priority: 4
+    include_terms:
+      - red sea shipping
+      - houthi attacks
+      - suez canal disruption
+      - shipping reroutes
+      - freight rates surge
+      - container shipping disruption
+      - port strike
+    exclude_terms: []
+    impact_channels:
+      - trade_disruption
+      - goods_inflation
+      - margins
+    affected_sectors:
+      - transportation
+      - retail
+      - autos
+      - chemicals
+    rationale: >
+      Shipping-route disruptions can raise freight costs, delay supply chains,
+      and pressure margins for import-reliant sectors.
+
+  - id: commodity_food_shock
+    enabled: true
+    topic: commodity_inflation
+    priority: 4
+    include_terms:
+      - commodity shock
+      - food prices surge
+      - grain export ban
+      - crop failure
+      - copper shortage
+      - metal prices surge
+      - fertilizer prices surge
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - inflation
+      - margins
+      - global_growth
+    affected_sectors:
+      - food_beverage
+      - retail
+      - metals_mining
+      - industrials
+    rationale: >
+      Commodity and food shocks can affect inflation expectations, producer
+      margins, and demand in commodity-sensitive sectors.
+
+  - id: energy_power_shock
+    enabled: true
+    topic: energy_cost_shock
+    priority: 4
+    include_terms:
+      - natural gas prices surge
+      - power prices surge
+      - electricity shortage
+      - energy crisis
+      - refinery outage
+      - fuel shortage
+      - power grid stress
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - energy_costs
+      - inflation
+      - margins
+    affected_sectors:
+      - utilities
+      - chemicals
+      - industrials
+      - airlines
+    rationale: >
+      Energy and power shocks feed directly into margins and inflation,
+      especially for energy-intensive issuers.
+
+  - id: emerging_market_stress
+    enabled: true
+    topic: emerging_market_stress
+    priority: 4
+    include_terms:
+      - emerging market selloff
+      - EM currency crisis
+      - capital outflows
+      - frontier debt default
+      - sovereign spread widening
+      - emerging market debt stress
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - risk_appetite
+      - dollar_funding
+      - em_credit
+    affected_sectors:
+      - emerging_markets
+      - banks
+      - commodities
+    rationale: >
+      EM stress can be an early sign of tighter dollar liquidity and weaker
+      global risk appetite.
+
+  - id: ai_capex_power_cycle
+    enabled: true
+    topic: ai_capex_power_cycle
+    priority: 2
+    include_terms:
+      - AI capex surge
+      - AI bubble
+      - data center power demand
+      - power grid data centers
+      - semiconductor supply shock
+    exclude_terms:
+      - opinion
+    impact_channels:
+      - capital_spending
+      - power_demand
+      - risk_appetite
+    affected_sectors:
+      - technology
+      - utilities
+      - power
+      - semiconductors
+    rationale: >
+      AI infrastructure spending and power-demand shocks can affect sector
+      capex, energy demand, and equity-led risk appetite, but should rank below
+      direct credit, rates, and macro stress items.

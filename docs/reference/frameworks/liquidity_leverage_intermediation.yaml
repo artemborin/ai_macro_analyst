@@ -1,0 +1,196 @@
+title: "Liquidity, Leverage, and Financial Intermediation"
+sources:
+  - name: "Adrian & Shin (2010): Liquidity and Leverage"
+    url: "https://www.newyorkfed.org/research/staff_reports/sr328"
+  - name: "BIS Annual Economic Report 2014, Chapter III"
+    url: "https://www.bis.org/publ/arpdf/ar2014e3.htm"
+  - name: "Brave & Butters (2011): Financial Conditions Indexes"
+    url: "https://www.chicagofed.org/publications/economic-perspectives/2011/1q-brave-butters"
+date: timeless
+relevance: >
+  Defines how financial market liquidity is generated endogenously by
+  intermediary balance sheet dynamics, why leverage is procyclical, and
+  how the feedback loop between asset prices and balance sheets creates
+  amplification that drives regime transitions in credit markets.
+
+content: |
+  CORE THESIS: LIQUIDITY = BALANCE SHEET GROWTH
+
+  Adrian & Shin redefine liquidity: "Financial market liquidity can be
+  understood as the rate of growth of aggregate balance sheets."
+  Liquidity is not a fixed stock — it is a dynamic flow tied to how
+  hard financial intermediaries search for borrowers. "In the
+  sub-prime mortgage market we have seen that when balance sheets are
+  expanding fast enough, even borrowers that do not have the means to
+  repay are granted credit — so intense is the urge to employ surplus
+  capital."
+
+  PROCYCLICAL LEVERAGE MECHANISM
+
+  Security broker-dealers exhibit strongly procyclical leverage: high
+  leverage during booms, low during busts. Panel regression: coefficient
+  on total asset growth = 0.83 (p=0.00), R-squared jumps from 5% to
+  62% when asset growth is included.
+
+  This is the REVERSE of household behavior. Households have passive
+  leverage: when home prices rise, equity rises, leverage falls. Banks
+  with historical cost accounting target roughly fixed leverage ratios.
+  Only mark-to-market institutions (broker-dealers, investment banks)
+  show strong procyclicality.
+
+  WHY: VaR-based risk management. When measured risk (unit VaR) falls
+  during booms, banks expand to maintain constant VaR/equity ratio.
+  When unit VaR rises during busts, they must contract. "Procyclical
+  leverage then follows directly from the counter-cyclical nature of
+  unit value-at-risk." Empirical: lagged trading VaR growth coefficient
+  = -0.06 (p=0.01) in leverage regression.
+
+  REPOS AS THE ADJUSTMENT MARGIN
+
+  Repos and reverse repos are the primary margin of adjustment. Balance
+  sheet expansions and contractions are achieved through changes in
+  short-term collateralized borrowing. Repo growth coefficient in
+  leverage regression = 0.22 (p=0.00), R-squared = 24%. Lehman
+  Brothers balance sheet: "Shareholder equity is around 4% of total
+  assets (implying leverage of around 25). Short-term borrowing in
+  terms of repurchase agreements takes up the remainder."
+
+  THE AMPLIFICATION FEEDBACK LOOP
+
+  Positive feedback: stronger balance sheets → increased demand for
+  assets → higher asset prices → even stronger balance sheets.
+  Illustrative: 1% price increase on a 10x leveraged balance sheet
+  triggers purchase of 9 additional units to restore target leverage,
+  amplifying the original shock by 9x.
+
+  Works symmetrically in reverse: asset price decline → balance sheet
+  weakened → forced selling to reduce leverage → further price decline.
+  "Weaker balance sheets lead to greater sales of the asset, which
+  depresses the asset's price and leads to even weaker balance sheets."
+  Breaks only when: (1) markets are perfectly liquid (infinite depth),
+  or (2) external intervention arrests the feedback.
+
+  REPO GROWTH FORECASTS RISK PRICING
+
+  Weekly primary dealer repo growth significantly forecasts VIX
+  innovations. Critically, it forecasts the VOLATILITY RISK PREMIUM
+  (implied minus realized vol), NOT realized volatility itself.
+
+  Repo growth on VIX: coefficient -0.28 (p=0.00), R-squared from 4.9%
+  to 9.0% with repo included. On volatility risk premium: coefficient
+  -0.21 (p=0.05). On realized vol: coefficient 0.01 (p=0.89 — no
+  effect).
+
+  Interpretation: expanding repos → VIX falls → risk-on. Contracting
+  repos → VIX rises → risk-off. The channel is through PRICING OF
+  RISK, not actual economic uncertainty.
+
+  HISTORICAL PATTERNS
+
+  1998 (LTCM): "very large contractions in balance sheet size,
+  accompanied by large falls in leverage." Rapid, sharp deleveraging.
+  All five major investment banks showed simultaneous contraction.
+
+  2007-08: different pattern — as of Q1 2008, balance sheets had not
+  contracted comparably. Instead, equity was declining (credit losses
+  on mortgage portfolios) while assets were sticky. Bear Stearns and
+  Lehman Brothers had spiking unit VaR (VaR/total assets) in
+  2007Q4-2008Q1 — early warning of imminent failure.
+
+  Shadow banking role: Brave-Butters note that "the network of
+  financial firms outside the traditional commercial banking system —
+  the shadow banking system — was at the forefront of many of the
+  major events of the crisis." Leverage in shadow banking, tracked
+  through NFCI banking sub-index, amplifies the intermediation
+  channel.
+
+key_claims:
+  - claim: "Broker-dealer leverage is strongly procyclical with R-squared of 0.62"
+    evidence: >
+      Adrian & Shin: panel regression of leverage change on asset growth
+      for security broker-dealers. Coefficient = 0.83 (p=0.00), R-squared
+      jumps from 0.05 to 0.62 with asset growth included.
+    conditions: >
+      Holds for mark-to-market institutions. Commercial banks target
+      roughly fixed leverage — effect is much weaker. Households show
+      inverse relationship (passive leverage).
+
+  - claim: "Repo growth forecasts VIX innovations at the 1% significance level"
+    evidence: >
+      Adrian & Shin Table 5: repo growth coefficient = -0.28 (p=0.00).
+      Reverse repo growth = -0.24 (p=0.00). Net repo growth = -0.06
+      (p=0.00). Forecasting R-squared nearly doubles (4.9% to 9.0%).
+    conditions: >
+      Weekly frequency. Aggregate primary dealer data from NY Fed FR2004.
+      Effect is on the vol risk premium specifically, not realized vol.
+
+  - claim: "Unit VaR spikes at individual institutions serve as early warning of failure"
+    evidence: >
+      Adrian & Shin: Bear Stearns and Lehman Brothers were clear outliers
+      in unit VaR by 2007Q4-2008Q1, months before their respective
+      failures (March 2008 and September 2008). "Balance sheets under
+      considerable stress."
+    conditions: >
+      Requires access to quarterly 10-K/10-Q VaR disclosures. At the
+      aggregate level, rising average unit VaR signals a regime shift
+      toward contraction.
+
+  - claim: "The financial cycle lasts 15-20 years and is driven by credit and property price dynamics"
+    evidence: >
+      BIS Annual Report 2014: "The financial cycle is different from
+      the business cycle. It is best measured by a combination of credit
+      aggregates and property prices and lasts much longer, roughly 15
+      to 20 years." Its peak predicts balance sheet recessions with
+      permanent output losses of 7.5-10%.
+    conditions: >
+      Measured by credit-to-GDP gap and real property prices. Finance-
+      neutral output gaps incorporating these variables outperform
+      traditional measures in real time.
+
+applications:
+  - concept: credit_liquidity
+    how: >
+      Liquidity is endogenous to intermediary behavior. Monitor repo
+      growth for the high-frequency signal and credit-to-GDP gap for
+      the structural signal. Liquidity can evaporate rapidly when the
+      feedback loop reverses — much faster than fundamentals would
+      suggest.
+
+  - concept: market_regime
+    how: >
+      Expansion regime: leverage up, VaR down, repos growing, VIX
+      declining. Contraction regime: leverage down, VaR up, repos
+      shrinking, VIX spiking. The transition between regimes is
+      amplified by the feedback loop.
+
+  - narrative: financial_contagion
+    how: >
+      One institution's forced selling depresses prices, weakening
+      other institutions' balance sheets, triggering further selling.
+      The mechanism is balance-sheet-to-balance-sheet transmission
+      through common asset markets.
+
+  - narrative: rate_leverage_squeeze
+    how: >
+      When asset prices fall, intermediaries must deleverage by selling
+      assets and paying down debt. The feedback loop amplifies. Bear
+      Stearns, Lehman, Merrill Lynch all experienced this squeeze.
+
+diagnostic_signals:
+  high_frequency:
+    - "Primary dealer repo growth (weekly, NY Fed FR2004)"
+    - "VIX level and vol risk premium (implied minus realized)"
+    - "Broker-dealer CDS spreads"
+    - "Financial sector equity performance relative to S&P 500"
+
+  quarterly:
+    - "Broker-dealer leverage ratios (10-K/10-Q)"
+    - "Unit VaR per dollar of assets (individual institution level)"
+    - "VaR-to-equity ratio stability"
+    - "Net repo position of primary dealers"
+
+  structural:
+    - "Credit-to-GDP gap (BIS)"
+    - "Real property price index"
+    - "Finance-neutral output gap (Borio et al)"
+    - "Shadow banking leverage (NFCI banking sub-index)"

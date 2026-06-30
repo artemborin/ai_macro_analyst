@@ -1,0 +1,140 @@
+title: "SVB Failure and Banking Stress, March 2023"
+sources:
+  - name: "Kimble & Seay (2024): The interaction of bank leverage, interest rate risk, and runnable funding"
+    url: "https://doi.org/10.17016/2380-7172.3560"
+  - name: "Federal Reserve Financial Stability Report, May 2023"
+    url: "https://www.federalreserve.gov/publications/2023-may-financial-stability-report-overview.htm"
+date: 2023-03
+relevance: >
+  Demonstrates how interest rate risk, concentrated funding, and
+  inadequate liquidity management interact to cause bank failures.
+  Introduces the Lower Friction Liquidity (LFL) metric as a diagnostic
+  for banking system fragility.
+
+content: |
+  WHAT HAPPENED:
+  "Silicon Valley Bank (SVB), Signature Bank, and First Republic Bank
+  (FRC) had too little useable liquidity relative to their runnable
+  funding and too little capital given the magnitude of their interest
+  rate risk." (Kimble & Seay)
+
+  FRAGILITY BUILDUP (2020-2022):
+  From 2020 to 2022, banks "invested heavily in longer-maturity
+  securities and loans" at historically low yields. When inflation
+  unexpectedly rose in 2022 and long-term yields surged, "substantial
+  reductions in the fair value of fixed-rate bank loans and securities"
+  resulted. The market-adjusted CET1 ratio (MACET1) — accounting for
+  unrealized fair value losses on ALL securities and loans — shows
+  "bank capital would be significantly depleted in an extreme scenario
+  where fair value losses are realized."
+
+  LOWER FRICTION LIQUIDITY (LFL):
+  LFL = (cash + useable AFS securities) / (uninsured deposits + STWF)
+
+  "Useable AFS" is the maximum amount of AFS securities a bank can
+  liquidate without breaching its CET1 capital requirement, assuming
+  each dollar sold incurs the average fair value loss of the portfolio.
+
+  LFL ratios fell materially during 2022 as: (1) cash/reserve positions
+  declined with Fed tightening, (2) AFS portfolios shifted toward
+  held-to-maturity (reducing usability), (3) uninsured deposits
+  remained high.
+
+  Banks in the bottom quartile of LFL (ratio <0.33) could cover just
+  ONE-THIRD of their runnable funding by selling most liquid assets.
+
+  PRE-FAILURE DIVERGENCE:
+  In the year before SVB's failure, low-LFL banks "shed more cash than
+  their peers and retained fewer AFS securities, despite a comparable
+  build in uninsured deposits." High-LFL banks maintained useable
+  liquidity through 2022.
+
+  MARKET PRICING — LATE RECOGNITION:
+  "Markets priced the interaction of vulnerabilities captured by low
+  LFL ratios AFTER the failure of SVB." Cumulative stock returns were
+  indistinguishable between low and high LFL groups before SVB failed —
+  "evidence of parallel trends." After failure, low-LFL banks
+  underperformed by 6.7 percentage points on average (p<0.01).
+
+  DEPOSIT FLIGHT:
+  Banks with low LFL ratios had "roughly 8.2 percentage points less
+  average quarterly uninsured deposit growth than their peers after
+  the failure of SVB." The finding is robust to controlling for
+  above-average uninsured deposit reliance and MACET1 ratios.
+
+  POST-FAILURE RESPONSE (Fed FSR May 2023):
+  "The Federal Reserve, together with the FDIC and the Department of
+  the Treasury, took decisive actions to protect bank depositors and
+  support the continued flow of credit." Markets normalized and
+  deposit flows stabilized, though "some banks that experienced large
+  deposit outflows continued to experience stress."
+
+key_claims:
+  - claim: "Low-LFL banks underperformed high-LFL banks by 6.7pp after SVB's failure"
+    evidence: >
+      Kimble & Seay Table 1, Column 3: LFL Ratio < bottom quartile
+      coefficient = -0.067 (p<0.01). Robust to controls for MACET1
+      ratio below CET1 requirement and above-average uninsured deposit
+      reliance. Sample: 296 publicly traded banks, March 8 to May 31, 2023.
+    conditions: >
+      Similar cumulative returns before SVB failure suggest markets
+      overlooked the interaction of interest rate risk, liquidity, and
+      runnable funding until a bank actually failed.
+
+  - claim: "Low-LFL banks lost 8.2pp more uninsured deposits per quarter than peers"
+    evidence: >
+      Kimble & Seay Table 2, Column 1: LFL Ratio < bottom quartile
+      coefficient = -0.082 (p<0.01). After controls: -0.055 (p<0.01).
+    conditions: >
+      Consistent with hypothesis that "banks with an unmatched reliance
+      on uninsured deposits are likely to have greater difficulty in
+      maintaining or attracting a stable deposit base."
+
+  - claim: "Banks in the bottom LFL quartile could cover just one-third of runnable funding"
+    evidence: >
+      Kimble & Seay: "firms in the bottom quartile of the LFL ratio
+      distribution could cover just one-third of their runnable funding
+      by selling their most useable, liquid assets."
+    conditions: >
+      Uses 2022:Q4 balance sheet data. Assumes severe conditions where
+      banks cannot access funding markets or raise equity.
+
+  - claim: "After SVB failure, low-LFL banks significantly increased cash positions and moved toward AFS securities"
+    evidence: >
+      Kimble & Seay LFL decomposition (Figure 4): After Q1 2023,
+      low-LFL banks "shored up significantly more liquidity by
+      increasing their cash positions and moving toward AFS securities."
+    conditions: >
+      Reactive adjustment — the vulnerability was visible ex ante in
+      the LFL ratios but markets and the banks themselves did not act
+      until after a failure demonstrated the risk.
+
+applications:
+  - concept: credit_liquidity
+    lesson: >
+      Banking system liquidity depends on the interaction of asset
+      duration, capital adequacy, and funding stability — not any one
+      factor alone. LFL captures this interaction.
+
+  - narrative: rate_leverage_squeeze
+    lesson: >
+      Rapid rate increases create unrealized losses that impair bank
+      capital, reducing their ability to liquidate assets to meet
+      outflows. The interest rate risk → liquidity risk transmission
+      is the core vulnerability exposed by SVB.
+
+  - narrative: financial_contagion
+    lesson: >
+      One bank failure reveals previously-ignored vulnerabilities in
+      similar banks, triggering deposit flight and stock price decline
+      across the cohort. Markets did not differentiate before SVB but
+      differentiated immediately after.
+
+diagnostic_signals:
+  - "LFL ratio distribution across banking system"
+  - "MACET1 ratios (CET1 adjusted for all unrealized losses)"
+  - "Uninsured deposit concentration by institution"
+  - "AFS vs HTM portfolio allocation shifts"
+  - "Bank stock performance vs S&P 500"
+  - "FHLB advances (sign of emergency liquidity sourcing)"
+  - "Discount window borrowing levels"

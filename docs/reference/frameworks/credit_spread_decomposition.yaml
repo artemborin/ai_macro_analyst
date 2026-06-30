@@ -1,0 +1,190 @@
+title: "Credit Spread Decomposition: Default Risk vs. Excess Bond Premium"
+sources:
+  - name: "Gilchrist & Zakrajšek (2011): Credit Spreads and Business Cycle Fluctuations"
+    url: "https://www.nber.org/papers/w17021"
+  - name: "Adrian & Shin (2010): Liquidity and Leverage"
+    url: "https://www.newyorkfed.org/research/staff_reports/sr328"
+  - name: "Sarisoy (2023): Elevated Option-Implied Interest Rate Volatility and Downside Risks"
+    url: "https://doi.org/10.17016/2380-7172.3404"
+  - name: "Adrian, Boyarchenko, Giannone (2019): Vulnerable Growth"
+    url: "https://www.newyorkfed.org/research/staff_reports/sr794"
+date: timeless
+relevance: >
+  The system monitors HY OAS as its core credit gauge. The same OAS level
+  can mean very different things depending on whether it is driven by higher
+  default expectations or by a higher risk/liquidity premium. This
+  decomposition determines how to interpret spread moves.
+
+content: |
+  Credit spreads = expected default loss + excess bond premium (EBP)
+
+  Expected default loss: compensation for the statistical probability of
+  default, derived from firm fundamentals (leverage, earnings, distance-
+  to-default). Gilchrist-Zakrajšek use the Merton (1974) distance-to-default
+  framework: equity as a call option on firm value, with strike price equal
+  to face value of debt. Default risk moves slowly, driven by economic cycle.
+
+  Excess bond premium (EBP): the residual — everything in the credit spread
+  not explained by expected default risk. Captures risk appetite, dealer
+  intermediation capacity, funding conditions, and flight-to-quality flows.
+
+  The GZ decomposition methodology: regress log credit spreads on
+  distance-to-default, bond characteristics (duration, par amount, coupon,
+  age, callability), industry fixed effects, and credit rating fixed effects.
+  The predicted spread captures default risk; the residual is the EBP.
+  The model explains ~65-70% of spread variation (R-squared 0.649-0.700).
+
+  Key empirical result: the EBP component, not the default component,
+  drives the predictive power of credit spreads for the real economy.
+  Over 1985-2010, the default component has NO forecasting power for GDP
+  growth; the EBP accounts for ALL predictive content.
+
+  Mechanism: EBP reflects the effective risk-bearing capacity of the
+  financial sector. When broker-dealer balance sheets deteriorate, their
+  CDS spreads rise, and the EBP rises in near-lockstep. Adrian & Shin
+  document that this capacity is procyclical — intermediaries expand
+  balance sheets via repos during booms (compressing EBP) and contract
+  during busts (widening EBP). The feedback loop amplifies: weaker
+  balance sheets → reduced risk-taking → wider EBP → asset price
+  declines → even weaker balance sheets.
+
+  Practical implication: when HY OAS widens, the system should
+  distinguish between:
+
+  1. Fundamentals-driven widening (rising defaults, weakening earnings)
+     → slow, persistent, aligns with economic deterioration
+
+  2. Risk-premium-driven widening (sentiment, intermediary capacity)
+     → fast, potentially reversible, may not reflect real economy yet
+     → but EBP spikes predict future economic weakness
+
+  3. Liquidity-driven widening (dealer capacity, fund flows)
+     → fast, self-reinforcing (margin calls → more selling),
+        may require external intervention to reverse
+
+key_claims:
+  - claim: "100bp increase in EBP predicts 1.5-2.0pp decline in GDP over next 4 quarters"
+    evidence: >
+      Gilchrist-Zakrajšek Table 7: EBP coefficient on 4-quarter GDP growth =
+      -0.364 (full sample 1973-2010, t-stat 5.36) and -0.501 (1985-2010
+      subsample, t-stat 6.80). The predicted GZ spread coefficient is only
+      -0.258 and becomes insignificant (coef -0.023, t-stat 0.20) in the
+      post-1985 subsample.
+    conditions: >
+      Effect is stronger in the post-1985 period (stable monetary policy regime).
+      Investment components (E&S, structures, inventories) show the largest
+      responses — EBP impact on investment is more than twice the default
+      component's impact.
+
+  - claim: "EBP shocks explain >10% of output variation and 25% of investment variation at business cycle frequencies"
+    evidence: >
+      Gilchrist-Zakrajšek Figure 6: forecast error variance decomposition
+      from VAR. One-standard-deviation EBP shock (20bp) causes GDP to bottom
+      out ~0.5pp below trend after 5 quarters, investment drops much more
+      severely. Stock market experiences cumulative ~7pp decline.
+    conditions: >
+      Based on 8-variable VAR (consumption, investment, GDP, inflation, EBP,
+      stock return, 10yr Treasury, fed funds). Identified via recursive
+      ordering with EBP ordered after macro variables but before asset prices.
+
+  - claim: "Broker-dealer CDS spreads and the EBP move almost one-to-one"
+    evidence: >
+      Gilchrist-Zakrajšek Figure 8: striking comovement between EBP and
+      average 1-year CDS spread of primary dealers over 2003-2010. VAR
+      analysis confirms: adverse shock to broker-dealer excess returns leads
+      to immediate and persistent rise in both their CDS spreads and the EBP.
+    conditions: >
+      CDS data available only from ~2003; prior to that, the correlation
+      between EBP and Fed's SLOOS lending standards survey is also high.
+
+  - claim: "Intermediary leverage is procyclical and drives the credit cycle"
+    evidence: >
+      Adrian & Shin: panel regression shows strongly positive relationship
+      between changes in total assets and changes in leverage for broker-
+      dealers (coefficient 0.83, R-squared 0.62). Repos are the margin
+      of adjustment — repo growth explains 24% of leverage variation. This
+      is the reverse of household behavior (passive leverage).
+    conditions: >
+      Holds when balance sheets are marked to market (investment banks,
+      broker-dealers). Commercial banks with historical cost accounting
+      target roughly fixed leverage ratios — the effect is weaker.
+
+  - claim: "Weekly repo growth forecasts VIX innovations — the volatility risk premium, not realized volatility"
+    evidence: >
+      Adrian & Shin Table 5: repo growth coefficient on VIX = -0.28
+      (p=0.00). Forecasting R-squared nearly doubles from 4.9% to 9.0%
+      when repo growth is included. The effect is specific to the volatility
+      risk premium (implied minus realized vol), not realized volatility
+      itself (coefficient 0.01, p=0.89).
+    conditions: >
+      Weekly frequency; aggregate NY Fed primary dealer data (FR2004 form).
+      Negative coefficient: expanding repos predict VIX decline (risk-on);
+      contracting repos predict VIX rise (risk-off).
+
+  - claim: "Higher interest rate implied volatility predicts larger downside risks to economic activity"
+    evidence: >
+      Sarisoy Table 1: 100bp increase in implied interest rate volatility
+      associated with 256K decline in median housing starts, 3.5pp decline in
+      median industrial production growth, 1.8pp increase in median
+      unemployment rate. Effects are asymmetric — 25th percentile of housing
+      starts drops by 593K (vs 85K at 75th percentile), indicating wider
+      distribution and larger downside risks.
+    conditions: >
+      Estimated 1995-2023. Current period (post-2021) differs from historical
+      episodes: elevated vol reflects inflation uncertainty, not just growth
+      risk. Controls include yield curve slope, short-rate level, and VIX.
+
+applications:
+  - concept: market_regime
+    how: >
+      The credit dimension of regime classification should be informed by
+      which spread component is moving. Risk-premium-driven widening (EBP
+      spike) = risk_off regime. Fundamental-driven widening with stable VIX
+      = dispersion (sector-specific credit deterioration). EBP reaching
+      record levels (275bp in Oct 2008) = crisis regime.
+
+  - concept: credit_liquidity
+    how: >
+      HY OAS thresholds should be interpreted differently based on
+      decomposition. HY OAS at 500bp from fundamental widening is more
+      persistent and concerning than HY OAS at 500bp from a VIX spike that
+      may reverse. The EBP's correlation with dealer CDS spreads and SLOOS
+      lending standards provides a cross-check.
+
+  - narrative: credit_risk_off
+    how: >
+      Classify whether risk-off is intermediary-capacity-driven (dealer
+      balance sheet stress, likely to reverse with policy action) or
+      fundamental (default expectations rising, likely to persist). The
+      former creates opportunities; the latter creates risk.
+
+  - narrative: financial_contagion
+    how: >
+      The feedback loop (price decline → balance sheet weakening → forced
+      selling → further price decline) documented by Adrian & Shin is the
+      amplification mechanism for contagion. Monitor repo growth and
+      broker-dealer CDS as early warning of the loop engaging.
+
+diagnostic_signals:
+  ebp_rising:
+    - "VIX rising simultaneously with OAS"
+    - "Treasury yields falling (flight to quality)"
+    - "Primary dealer repo positions contracting"
+    - "Broker-dealer CDS spreads widening"
+    - "SLOOS showing tightening lending standards"
+    - "ETF NAV discounts appearing"
+    - "Fund outflows accelerating"
+
+  default_risk_rising:
+    - "Distance-to-default declining across firms"
+    - "OAS widening without proportional VIX move"
+    - "Rating downgrades accelerating"
+    - "Earnings revisions turning negative across sectors"
+    - "Expected default frequencies (Moody's EDF) rising"
+
+  intermediary_stress:
+    - "Broker-dealer equity underperforming broad market"
+    - "Unit VaR (VaR/total assets) spiking at individual institutions"
+    - "VaR-to-equity ratio rising above historical stability range"
+    - "Financial sector ROA declining"
+    - "Interest rate implied volatility (MOVE) elevated"

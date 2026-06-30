@@ -1,0 +1,160 @@
+title: "Dollar Funding and Global Credit Transmission"
+sources:
+  - name: "McCauley, McGuire, Sushko (2015): Global dollar credit: links to US monetary policy and leverage"
+    url: "https://www.bis.org/publ/work483.htm"
+date: timeless
+relevance: >
+  Offshore dollar credit (~$9 trillion) is a major transmission channel
+  for Fed policy to the global economy. Understanding its drivers and
+  vulnerabilities is essential for assessing global financial conditions
+  and contagion risk.
+
+content: |
+  SCALE AND STRUCTURE:
+  Dollar credit to non-financial borrowers outside the US reached
+  ~$8 trillion by mid-2014 (13% of non-US GDP), ~$9 trillion
+  including non-bank financials. This exceeds euro ($2.5T) and yen
+  ($0.6T) offshore credit combined.
+
+  Critical misconception corrected: US financial institutions do NOT
+  dominate offshore dollar credit. "Only $2.3 trillion out of the $8.6
+  trillion in dollar claims on non-banks outside the US were held in
+  the US." About 80% of dollar bank loans to non-US borrowers are
+  booked at banks outside the US. The popular metaphor of Fed QE
+  injecting liquidity into US banks that spills offshore is wrong.
+
+  TWO-REGIME MODEL OF TRANSMISSION:
+
+  Pre-crisis (Phase 1 — bank channel):
+  Low fed funds → low VIX → cheap wholesale funding → bank leverage
+  up → offshore dollar bank lending grows. VIX is the key signal.
+  "A one per cent increase in annualised financial market implied
+  volatility is associated with a 0.12 to 0.15 per cent lower growth
+  rate" of offshore dollar bank credit.
+
+  Banks in the 2004-06 tightening cycle "took comfort from the
+  Federal Reserve's 'measured pace' of very gradual tightening...
+  induced low volatility and allowed banks to leverage up despite
+  steady increases in the federal funds target."
+
+  Post-crisis (Phase 2 — bond channel):
+  Fed QE → term premium compression → portfolio rebalancing → bond
+  fund inflows into EM/HY/IG → offshore dollar bond issuance surges
+  → spreads compress even as volume grows.
+
+  The regime break is visible at Q1 2009. Rolling regression
+  coefficients on lagged term premium changes abruptly turn negative.
+  "A one standard deviation increase in fund inflows is associated
+  with 0.2 per cent higher growth rate in US dollar debt securities
+  issued by non-bank borrowers outside the US."
+
+  The bank share of offshore dollar bonds fell from ~17% to ~10%
+  between Q4 2007 and Q4 2013. Non-bank investors increased holdings
+  from $1.3T to $3.1T. This structural shift means offshore dollar
+  credit is now more sensitive to bond fund flow dynamics than to
+  bank leverage cycles.
+
+  CARRY TRADE DYNAMICS:
+  Dollar credit flows to where local interest rates are highest
+  relative to US rates. Post-crisis, a 1pp wider policy rate gap
+  is associated with ~4% more dollar bank loans (coefficient 0.181,
+  p<0.01, up from 0.029 pre-crisis). A 1pp wider 10-year yield gap
+  is associated with faster dollar bond growth (coefficient 0.086,
+  p<0.01, vs 0.045 insignificant pre-crisis).
+
+  TAYLOR RULE SIGNAL:
+  "When the effective federal funds rate is below that prescribed by
+  the Taylor rule, hardly any instances of year-on-year shrinkage
+  in offshore US dollar bank lending are observed." Scatter R-squared
+  = 0.281 for simple PCE Taylor rule.
+
+  EM VULNERABILITIES:
+  Dollar bond issuance by EM corporates through offshore SPVs creates
+  hidden exposures: "bonds issued by offshore affiliates of emerging
+  market firms are not captured in balance of payments statistics."
+  Dollar borrowing reached >$300B in Brazil, >$1.1T in China, >$125B
+  in India. "A substantial part of dollar bond issuance has come from
+  first-time issuers."
+
+key_claims:
+  - claim: "VIX is the dominant driver of offshore dollar bank lending"
+    evidence: >
+      McCauley et al: "a one per cent increase in annualised financial
+      market implied volatility [VIX] is associated with a 0.12 to
+      0.15 per cent lower growth rate" of offshore dollar bank credit.
+      "A one per cent higher wholesale market leverage growth is
+      associated with 0.13 per cent higher growth rate."
+    conditions: >
+      Dominant in the pre-crisis (bank channel) regime. Post-crisis,
+      VIX matters less for bond issuance; term premium matters more.
+
+  - claim: "Term premium compression drives offshore dollar bond issuance post-2009"
+    evidence: >
+      McCauley et al: "Turner (2013b) associates the US term premium
+      compression between 2010 and 2013 with an unprecedented $1.03
+      trillion of net emerging market international bond issuance."
+      Scatter R-squared = 0.178 for Q1 2009-Q3 2014 term premium
+      vs bond issuance.
+    conditions: >
+      "Effect disappeared recently as the Federal Reserve began
+      scaling back its asset purchases and the term premium has risen."
+      This is exactly the taper tantrum mechanism.
+
+  - claim: "National policies to restrict dollar credit are limited by multinational firms' ability to borrow through offshore affiliates"
+    evidence: >
+      McCauley et al: "faced with more expensive local dollar bank
+      debt, emerging market firms can borrow dollars through offshore
+      affiliates." Chinese real estate developers selling high-yielding
+      dollar bonds in Hong Kong as example.
+    conditions: >
+      When offshore bond markets are open and accessible. Breaks when
+      global bond markets effectively close (late 2008).
+
+applications:
+  - concept: credit_liquidity
+    how: >
+      The $9T+ stock of offshore dollar credit is a second credit
+      market to monitor beyond US domestic. Its drivers differ by
+      regime (VIX pre-crisis, term premium post-crisis).
+
+  - narrative: fed_cuts_delayed
+    how: >
+      If Fed cuts are delayed, term premium stays elevated → reduced
+      bond fund inflows → slower offshore dollar bond issuance →
+      rollover stress for the accumulated stock. Rate differentials
+      widen → carry trades remain attractive → continued EM dollar
+      borrowing but at higher rates.
+
+  - narrative: financial_contagion
+    how: >
+      Dollar funding freeze (as in Q4 2008) cuts off non-US banks
+      from wholesale dollar funding → they cut dollar credit → EM
+      borrowers face rollover crisis. The bond channel adds fund
+      flow contagion: taper tantrum outflows hit all EM simultaneously.
+
+  - narrative: dedollarisation
+    how: >
+      National policies face structural headwinds from multinational
+      offshore borrowing. Dollar's dominance in offshore credit creates
+      an automatic transmission channel for Fed policy to global
+      conditions.
+
+diagnostic_signals:
+  bank_channel:
+    - "VIX level and changes"
+    - "Financial CP + dealer repo outstanding (leverage proxy)"
+    - "Fed funds rate vs Taylor rule prescription"
+    - "USD NEER (broad dollar index)"
+
+  bond_channel:
+    - "UST 10yr term premium (Adrian-Crump-Moench)"
+    - "Bond mutual fund flows (EM, HY, IG, MBS)"
+    - "MOVE index (bond market volatility)"
+    - "EM sovereign and corporate CDS spreads"
+
+  vulnerability:
+    - "Offshore dollar credit to GDP ratio (BIS global liquidity)"
+    - "Policy rate differentials (EM vs Fed)"
+    - "10yr yield differentials"
+    - "Bank share of offshore bonds (structural shift indicator)"
+    - "First-time issuer share of EM bond issuance"

@@ -1,0 +1,137 @@
+title: "Federal Reserve Quantitative Tightening: Parameters and Transmission"
+sources:
+  - name: "Fed Press Release: Plans for Reducing the Balance Sheet (May 4, 2022)"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504b.htm"
+  - name: "FOMC Statement (May 1, 2024) — QT Slowdown"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm"
+  - name: "FOMC Statement (March 19, 2025) — Further QT Slowdown"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm"
+  - name: "Avalos, Ehlers, Eren (2019): September stress in dollar repo markets"
+    url: "https://www.bis.org/publ/qtrpdf/r_qt1912v.htm"
+  - name: "Federal Reserve Monetary Policy Report, February 2020"
+    url: "https://www.federalreserve.gov/monetarypolicy/2020-02-mpr-summary.htm"
+date: 2022-05-04
+relevance: >
+  QT reduces reserves, affects repo market functioning, and transmits
+  to financial conditions through term premium and reserve scarcity
+  channels. Understanding the pace parameters and historical precedent
+  (2017-2019 QT episode) is essential for assessing financial plumbing risk.
+
+content: |
+  QT PARAMETERS — 2022-2025 CYCLE:
+
+  Phase 1 (June 2022): Monthly redemption caps:
+  - Treasuries: $30B/month initial, rising to $60B after 3 months
+  - Agency debt + MBS: $17.5B/month initial, rising to $35B after 3 months
+  "Principal payments from securities held in the SOMA will be
+  reinvested to the extent that they exceed monthly caps."
+
+  Phase 2 — First slowdown (June 2024):
+  - Treasuries: $60B → $25B/month
+  - MBS: unchanged at $35B/month
+  - MBS principal payments exceeding the cap reinvested into Treasuries
+  Context: Fed stated it "has not gained greater confidence that
+  inflation is moving sustainably toward 2 percent."
+
+  Phase 3 — Second slowdown (April 2025):
+  - Treasuries: $25B → $5B/month
+  - MBS: unchanged at $35B/month
+  Context: "Uncertainty around the economic outlook has increased."
+  Waller dissented, preferring to maintain existing QT pace.
+
+  LONG-TERM OBJECTIVE:
+  "The Committee intends to slow and then stop the decline in the
+  size of the balance sheet when reserve balances are somewhat above
+  the level it judges to be consistent with ample reserves." The
+  endpoint is not a specific number — it depends on the demand for
+  reserves, which is uncertain.
+
+  PRIOR QT EPISODE (2017-2019) AND THE REPO LESSON:
+  The 2017-2019 QT removed ~$600B of reserves over nearly two years.
+  Combined with TGA volatility, this left the system with insufficient
+  buffer. The September 2019 repo stress event demonstrated the
+  consequences: SOFR more than doubled, intraday range hit 700bp.
+
+  The BIS found that the SPEED of reserve drainage matters more than
+  the total amount. QT's slow, predictable drainage was manageable;
+  the TGA's sudden $120B drainage in 30 days was not. But QT reduced
+  the buffer that would have absorbed the TGA shock.
+
+  The Fed characterized its 2019 repo operations and bill purchases
+  as "purely technical measures" unrelated to policy stance —
+  "distinct from the large-scale asset purchase programs" which
+  aimed at term premium compression.
+
+  MBS RUNOFF DYNAMICS:
+  MBS prepayments depend on mortgage rates. When rates are high
+  (as in 2022-2025), prepayments slow dramatically, causing actual
+  MBS runoff to fall well below the $35B cap. This means QT's
+  effective pace is slower than the headline cap suggests. The
+  June 2024 decision to reinvest excess MBS payments into Treasuries
+  shifts the portfolio composition toward shorter-duration assets.
+
+key_claims:
+  - claim: "QT pace was reduced from $95B/month peak to $40B/month by April 2025"
+    evidence: >
+      Fed press releases: Peak caps were $60B Treasuries + $35B MBS
+      = $95B/month. June 2024: Treasury cap cut to $25B ($60B total).
+      April 2025: Treasury cap cut to $5B ($40B total). Actual runoff
+      was below caps for MBS due to low prepayments.
+    conditions: >
+      The two successive slowdowns in 10 months (June 2024, April
+      2025) suggest the Fed is approaching the reserve scarcity
+      threshold and wants to avoid a repeat of September 2019.
+
+  - claim: "The 2017-2019 QT removed ~$600B of reserves but the September 2019 repo event showed the reserve buffer was insufficient"
+    evidence: >
+      BIS (Avalos et al.): Fed balance sheet runoff "removed about
+      $600B of reserves over nearly two years." Combined with TGA
+      drainage, this left insufficient buffer. SOFR doubled,
+      700bp intraday range.
+    conditions: >
+      The September 2019 event forced the Fed to resume balance
+      sheet expansion through bill purchases — effectively ending QT
+      before reserves reached a comfortable level. The lesson:
+      the "ample reserves" threshold is discovered by hitting it.
+
+  - claim: "Balance sheet operations for reserve management are distinct from QE"
+    evidence: >
+      Fed MPR Feb 2020: "Treasury bill purchases are distinct from
+      the large-scale asset purchase programs" — the former manages
+      reserves, the latter eases conditions via term premium
+      compression.
+    conditions: >
+      Market perception may not respect this distinction. The
+      2019 bill purchases were seen by some as stealth QE,
+      compressing risk premia regardless of stated intent.
+
+applications:
+  - concept: credit_liquidity
+    how: >
+      QT affects credit liquidity through the reserve channel. As
+      reserves decline, repo rates become more volatile, dealer
+      funding costs increase, and balance sheet capacity for market-
+      making shrinks. Monitor reserve levels and repo rate behavior
+      for early signs of reserve scarcity.
+
+  - narrative: rate_leverage_squeeze
+    how: >
+      QT + rate hikes compound: higher rates create unrealized losses
+      on bank securities portfolios (reducing capital), while QT
+      reduces the reserve buffer. This dual squeeze was the backdrop
+      for SVB's failure in March 2023.
+
+  - concept: rates_expectations
+    how: >
+      QT slowdown decisions signal Fed concern about reserve adequacy.
+      Successive slowdowns (as in 2024-2025) suggest the ample
+      reserves endpoint is approaching. QT cessation would remove
+      a source of term premium pressure.
+
+diagnostic_signals:
+  - "Reserve balances at the Fed (level and rate of change)"
+  - "SOFR vs fed funds rate (divergence signals repo stress)"
+  - "Treasury General Account balance and volatility"
+  - "Actual MBS runoff vs cap (prepayment-dependent)"
+  - "Fed repo operation take-up rates"
+  - "QT pace changes (redemption cap reductions)"

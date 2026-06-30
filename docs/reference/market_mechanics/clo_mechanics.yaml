@@ -1,0 +1,124 @@
+title: "CLO Structure, Scale, and Financial Accounts Treatment"
+sources:
+  - name: "Guse, Park, Saravay, Yook (2019): CLOs in the Financial Accounts of the United States"
+    url: "https://doi.org/10.17016/2380-7172.2447"
+  - name: "SIFMA: CLO Outstanding Data"
+    url: "https://www.sifma.org/resources/research/us-corporate-bonds-statistics/"
+date: 2019-09-20
+relevance: >
+  CLOs are the largest buyer of leveraged loans (~60% of the market)
+  and a key marginal demand source for sub-IG credit. Understanding
+  their structure, scale, and data treatment is essential for
+  interpreting credit demand dynamics and systemic risk.
+
+content: |
+  SCALE:
+  CLO outstanding grew from $264B (2011) to $617B (2018). As of
+  2019:Q2, total CLO holdings of leveraged loans reached $664.5B —
+  split between Cayman-domiciled CLOs ($501.4B) and Delaware-domiciled
+  CLOs ($163B). This total is consistent across data vendors: Intex
+  ($648B) and Refinitiv LPC Collateral ($621B).
+
+  Growth trajectory (quarterly outstanding, $B):
+  - Q1 2008: $290B (pre-crisis baseline)
+  - Q4 2009: $294B → Q4 2011: $261B (post-crisis runoff)
+  - Q4 2012: $277B (new issuance resumes)
+  - Q4 2014: $385B → Q4 2016: $474B → Q4 2018: $617B
+  Net issuance turned negative 2009-2011, then strongly positive
+  from 2012 onward with quarterly net issuance reaching $35B in
+  Q2 2018.
+
+  STRUCTURE:
+  CLOs are special-purpose vehicles (SPVs) holding diversified
+  portfolios of leveraged loans (secured loans to non-investment
+  grade or unrated borrowers). Portfolios are actively managed by
+  third-party asset managers.
+
+  Capital structure consists of rated debt tranches (AAA through BB)
+  and unrated equity. Debt tranche holders receive scheduled P&I;
+  equity holders receive residual cash flows after fees and debt
+  service. The "equity" tranche is typically structured as a
+  subordinated note, not actual equity.
+
+  DUAL-ISSUER STRUCTURE:
+  CLOs typically use two co-issuers: a primary issuer incorporated
+  offshore (mainly Cayman Islands) for tax-exempt treatment at the
+  entity level, and a domestic issuer (typically Delaware) to
+  broaden the US investor base. This structure complicates data
+  measurement — the Financial Accounts split CLO data across
+  table L.127 (domestic ABS issuers) and table L.133 (rest of
+  world sector).
+
+  INVESTOR BASE:
+  US investors hold the majority of Cayman-issued CLO securities.
+  Of $3,249B in foreign bonds held by US residents (2019:Q2),
+  $427.7B were CLO securities — about 13%. Investors are primarily
+  institutional: banks, insurance companies, pension funds, mutual
+  funds, and hedge funds.
+
+  DATA MEASUREMENT:
+  The Fed uses the Shared National Credit database (interagency
+  supervisory data on syndicated loans) to estimate domestic CLO
+  holdings. Cayman CLO data comes from the Treasury International
+  Capital (TIC) BL2 questionnaire (foreign customers' USD liabilities).
+  Foreign investors' holdings of Cayman CLO securities are NOT
+  captured as US cross-border transactions — a measurement gap.
+
+key_claims:
+  - claim: "CLO outstanding more than doubled from $264B to $617B between 2011 and 2018"
+    evidence: >
+      Guse et al. Figure 1 data: CLO outstanding $260.9B (Q3 2011)
+      to $616.1B (Q4 2018). Net issuance was negative through 2011,
+      turned positive in mid-2012, and accelerated through 2018.
+    conditions: >
+      Growth driven by post-crisis leveraged loan market expansion
+      and investor reach-for-yield in low-rate environment. New CLO
+      formation pace is the key demand driver for leveraged loans.
+
+  - claim: "Cayman-domiciled CLOs hold 75% of total CLO leveraged loan assets"
+    evidence: >
+      Guse et al.: Cayman CLOs held $501.4B vs Delaware CLOs $163B
+      of leveraged loans in 2019:Q2. Total: $664.5B. Cayman share: 75%.
+    conditions: >
+      The offshore domicile is a tax structure, not a geographic
+      reality — most investors are US-based. But it means CLO data
+      is split across domestic and international statistical tables.
+
+  - claim: "US investors held $427.7B of Cayman-issued CLO securities in 2019:Q2"
+    evidence: >
+      Guse et al.: "of the $3,249.3 billion of foreign bonds held
+      by U.S. residents in 2019:Q2, $427.7 billion were CLO securities."
+    conditions: >
+      Foreign investor holdings of Cayman CLOs are not captured in
+      US cross-border data, creating a measurement gap in systemic
+      risk assessment.
+
+applications:
+  - concept: credit_liquidity
+    how: >
+      CLO formation pace is a key demand indicator for leveraged
+      loans. When CLO issuance slows, the largest marginal buyer
+      of leveraged loans pulls back, widening loan spreads and
+      potentially spilling into HY bond markets through substitution.
+
+  - concept: refinancing_window
+    how: >
+      CLO reinvestment periods (typically 3-5 years) create cyclical
+      demand patterns. Expiring reinvestment periods reduce active
+      CLO buying, affecting leveraged loan demand and refinancing
+      conditions for sub-IG borrowers.
+
+  - narrative: rate_leverage_squeeze
+    how: >
+      CLOs are leveraged structures. Rising rates increase the cost
+      of CLO liabilities (floating-rate tranches tied to SOFR) but
+      also increase income on floating-rate loan collateral. The net
+      effect depends on the equity cushion and subordination levels.
+      Coverage test trips in stress force deleveraging.
+
+diagnostic_signals:
+  - "CLO net issuance pace (quarterly)"
+  - "CLO equity tranche spreads (demand indicator)"
+  - "Leveraged loan repricing activity"
+  - "CLO coverage test breach rates"
+  - "AAA CLO tranche spreads vs SOFR"

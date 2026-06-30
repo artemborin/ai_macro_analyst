@@ -1,0 +1,202 @@
+title: "FOMC Statement Decoder: Framework, Phrases, and Policy Signals"
+sources:
+  - name: "Clarida (2020): The Federal Reserve's New Framework: Context and Consequences"
+    url: "https://www.federalreserve.gov/newsevents/speech/clarida20201116a.htm"
+  - name: "FOMC Statement, March 19, 2025"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm"
+  - name: "Federal Reserve Monetary Policy Report, February 2020"
+    url: "https://www.federalreserve.gov/monetarypolicy/2020-02-mpr-summary.htm"
+  - name: "FOMC historical statement archive"
+    url: "https://www.federalreserve.gov/monetarypolicy/fomc_historical_year.htm"
+date: timeless
+relevance: >
+  FOMC language is deliberately precise — small word changes carry
+  large policy signals. Understanding the framework behind the
+  language and mapping phrase changes to policy stance is essential
+  for interpreting Fed communication.
+
+content: |
+  CURRENT FRAMEWORK — FLEXIBLE AVERAGE INFLATION TARGETING (FAIT):
+
+  Clarida (2020) described five key elements of the revised framework:
+
+  1. Delayed liftoff: Maintain near-zero rates "until PCE inflation
+  has risen to 2 percent on an annual basis" with complementary
+  conditions met.
+
+  2. Inflation overshooting: "The Committee will aim to achieve
+  inflation moderately above 2 percent for some time" to ensure
+  inflation averages 2 percent and expectations stay anchored.
+
+  3. Gradual normalization: Policy will "remain accommodative for
+  some time after the conditions to commence policy normalization
+  have been met."
+
+  4. Asymmetric approach: After liftoff, return inflation to 2
+  percent "but not below" — an asymmetry favoring above-target
+  outcomes.
+
+  5. Flexible commitment: Target 2 percent average inflation ex ante
+  "but not a time-inconsistent ex post commitment."
+
+  Clarida characterized this as "temporary price-level targeting at
+  the effective lower bound that reverts to flexible inflation
+  targeting" once normalization begins.
+
+  Maximum employment was redefined as "the highest level of employment
+  that does not generate sustained pressures that put the price-
+  stability mandate at risk" — meaning the Fed won't tighten solely
+  because unemployment falls below estimated natural levels.
+
+  STATEMENT STRUCTURE:
+  FOMC statements follow a rigid format. Changes between consecutive
+  statements are the signal. The system should diff consecutive
+  statements and flag changes in each section:
+
+  1. Economic assessment (current conditions)
+  2. Inflation assessment
+  3. Balance of risks / outlook
+  4. Policy decision
+  5. Forward guidance
+  6. Balance sheet policy
+  7. Dissents
+
+  CURRENT STATEMENT EXAMPLE (March 19, 2025):
+  Economic: "economic activity has continued to expand at a solid
+  pace" — standard positive baseline language.
+  Labor: "labor market conditions" described as "solid" with
+  unemployment "low and stable."
+  Inflation: "Inflation remains somewhat elevated" — hedged with
+  "somewhat," softer than "remains elevated" alone.
+  Uncertainty: "Uncertainty around the economic outlook has increased"
+  — notable addition flagging risk.
+  Decision: Held at 4.25%-4.50%.
+  Balance sheet: Reduced Treasury redemption cap from $25B to $5B
+  monthly (significant QT slowdown), maintained MBS cap at $35B.
+  Forward guidance: "carefully assess incoming data, the evolving
+  outlook, and the balance of risks."
+  Dissent: Waller (1 of 11) — favored maintaining existing QT pace.
+
+  TRANSMISSION MECHANICS (Fed MPR 2020):
+  Direct: Fed adjusts administered rates (IOER, ON RRP) to influence
+  the effective fed funds rate and broader money market rates.
+  "Yields on a broad set of money market instruments also moved lower,
+  roughly in line with the effective federal funds rate."
+  Balance sheet: Treasury bill purchases are "distinct from the
+  large-scale asset purchase programs" — technical reserve management
+  vs policy easing via term premium compression.
+
+phrase_codebook:
+  hawkish_signals:
+    - phrase: "inflation remains elevated"
+      meaning: "No rate cuts imminent. Inflation fight not over."
+      change_signal: "Insertion of 'remains' when prior said 'has eased'"
+
+    - phrase: "strongly committed to returning inflation to 2 percent"
+      meaning: "Priority is inflation over growth."
+      change_signal: "Addition of 'strongly' → escalation"
+
+    - phrase: "additional firming may be appropriate"
+      meaning: "Explicitly signals more hikes ahead."
+
+    - phrase: "the labor market remains tight"
+      meaning: "No growth concern. Room to keep rates elevated."
+
+  dovish_signals:
+    - phrase: "inflation has eased"
+      meaning: "Progress acknowledged. Cuts moving closer."
+      change_signal: "From 'remains elevated' → dovish shift"
+
+    - phrase: "economic activity has slowed"
+      meaning: "Growth concern. Shifts balance toward cuts."
+      change_signal: "From 'expanded at a solid pace' → significant"
+
+    - phrase: "risks roughly in balance"
+      meaning: "Dual mandate rebalanced — not inflation-only."
+
+    - phrase: "gains confidence that inflation is moving sustainably toward 2 percent"
+      meaning: "Precondition language for cuts. First cut 1-2 meetings away."
+
+    - phrase: "patient"
+      meaning: "On hold, leaning dovish."
+
+  uncertainty_signals:
+    - phrase: "uncertainty around the economic outlook has increased"
+      meaning: "Risk awareness elevated. Data-dependency intensified."
+      example: "March 2025 statement — added amid tariff/trade uncertainty."
+
+    - phrase: "data-dependent"
+      meaning: "Not committing. Markets read as mildly hawkish when inflation is the concern."
+
+  note: >
+    This codebook is derived from comparison of publicly available
+    FOMC statements in the historical archive. Additional source
+    material on central bank communication parsing (Lucca & Trebbi
+    2009, Hansen & McMahon 2016) would strengthen the evidence base
+    for market impact claims.
+
+key_claims:
+  - claim: "The FAIT framework represents 'temporary price-level targeting at the ELB that reverts to flexible inflation targeting'"
+    evidence: >
+      Clarida (2020): characterized the revised framework as "temporary
+      price-level targeting at the effective lower bound that reverts
+      to flexible inflation targeting" once normalization conditions
+      are met. Five elements: delayed liftoff, overshooting, gradual
+      normalization, asymmetric approach, flexible commitment.
+    conditions: >
+      Framework was designed for the post-GFC zero-lower-bound era.
+      Its application during high inflation (2022-2023) was asymmetric
+      — the "overshoot tolerance" element became irrelevant when
+      inflation was well above target.
+
+  - claim: "The Fed redefined maximum employment to remove the Phillips curve trigger for tightening"
+    evidence: >
+      Clarida (2020): maximum employment redefined as "the highest
+      level of employment that does not generate sustained pressures
+      that put the price-stability mandate at risk." Policymakers
+      won't tighten solely due to unemployment falling below estimated
+      natural levels.
+    conditions: >
+      In practice, this meant the Fed tolerated very low unemployment
+      (3.4% in Jan 2023) without preemptive tightening beyond what
+      realized inflation warranted. The framework may be revised in
+      the 2025 review cycle.
+
+  - claim: "Balance sheet operations for reserve management are distinct from QE as a policy tool"
+    evidence: >
+      Fed MPR Feb 2020: "Treasury bill purchases are distinct from
+      the large-scale asset purchase programs" deployed after the
+      financial crisis. The former manages reserves; the latter
+      eases conditions through term premium compression.
+    conditions: >
+      Market interpretation may not respect this distinction.
+      September 2019 repo operations and bill purchases were
+      perceived by some as stealth QE, compressing risk premia
+      even though the Fed characterized them as "purely technical."
+
+applications:
+  - narrative: fed_cuts_delayed
+    how: >
+      Trigger when: forward guidance language shifts hawkish (removal
+      of 'gains confidence' language, insertion of 'inflation remains
+      elevated'). Confirm with 2yr Treasury reaction.
+
+  - narrative: soft_landing
+    how: >
+      Supported when statement says 'economic activity expanding at
+      a solid pace' AND 'inflation has eased' simultaneously. This
+      Goldilocks language combination signals the soft landing
+      narrative is Fed-endorsed.
+
+  - concept: rates_expectations
+    how: >
+      Statement diffs feed directly into rates regime classification.
+      Track the direction of language change across consecutive
+      statements to identify rate expectation momentum.
+
+processing_guidance:
+  - "Always diff current statement against prior statement"
+  - "Focus on what changed, not what stayed the same"
+  - "Weight forward guidance changes > economic assessment > boilerplate"
+  - "Flag new dissents and their direction"
+  - "QT pace changes (redemption caps) are balance sheet policy signals"

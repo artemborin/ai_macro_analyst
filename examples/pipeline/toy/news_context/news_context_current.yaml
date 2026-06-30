@@ -1,0 +1,25 @@
+as_of: '2026-06-05'
+active_themes:
+  - id: oil_shipping_disruption
+    topic: oil_supply_shock
+    status: escalating
+    first_seen: '2026-06-05'
+    summary: "Sample oil shipping disruption is pushing crude prices higher."
+    trajectory: "New high-score item moved the theme from watch list to active."
+    key_evidence:
+      - "2026-06-05: Oil prices rise after shipping disruption"
+    impact_assessment:
+      channels:
+        - energy input costs
+        - inflation expectations
+      sectors:
+        - energy
+        - transportation
+      severity: medium
+recent_items:
+  - date: '2026-06-05'
+    title: "Oil prices rise after shipping disruption"
+    source: Example News
+    topics:
+      - oil_supply_shock
+    relevance: high

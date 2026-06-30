@@ -1,0 +1,55 @@
+as_of_date: '2026-06-05'
+generated_at: '2026-06-05T21:00:00+00:00'
+rates:
+  treasuries:
+    treasury_2y:
+      current: 3.95
+      as_of: '2026-06-05'
+      change_1w: -0.15
+    treasury_10y:
+      current: 4.25
+      as_of: '2026-06-05'
+      change_1w: -0.15
+  yield_curve:
+    yield_curve_10y2y:
+      current: 0.30
+      as_of: '2026-06-05'
+  fed_funds:
+    current: 4.50
+    as_of: '2026-06-05'
+credit:
+  spreads:
+    hy_oas:
+      current: 3.65
+      as_of: '2026-06-05'
+      change_1w: 0.45
+    ig_oas:
+      current: 1.15
+      as_of: '2026-06-05'
+      change_1w: 0.10
+  etfs:
+    hyg:
+      current: 78.10
+      as_of: '2026-06-05'
+      change_1w_pct: -1.76
+    lqd:
+      current: 108.45
+      as_of: '2026-06-05'
+      change_1w_pct: -0.69
+equities:
+  sp500:
+    current: 5200.0
+    as_of: '2026-06-05'
+    change_1w_pct: -2.80
+volatility:
+  vix:
+    current: 21.0
+    as_of: '2026-06-05'
+commodities:
+  oil_wti:
+    current: 79.20
+    as_of: '2026-06-05'
+stress:
+  financial_stress_index:
+    current: -0.05
+    as_of: '2026-06-05'

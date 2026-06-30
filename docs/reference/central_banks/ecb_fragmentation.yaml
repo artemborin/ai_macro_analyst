@@ -1,0 +1,86 @@
+title: "ECB Transmission Protection Instrument"
+sources:
+  - name: "ECB Press Release: The Transmission Protection Instrument (21 July 2022)"
+    url: "https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220721~973e6e7273.en.html"
+date: 2022-07-21
+relevance: >
+  The TPI is the ECB's tool for preventing sovereign spread divergence
+  from impairing monetary policy transmission. Relevant when monitoring
+  euro area fragmentation risk and ECB policy constraints.
+
+content: |
+  PURPOSE:
+  "The TPI will ensure that the monetary policy stance is transmitted
+  smoothly across all euro area countries" during policy normalization.
+  Addresses the risk that sovereign spreads of peripheral countries
+  widen beyond fundamentals during rate hiking cycles, disrupting
+  transmission.
+
+  MECHANISM:
+  "The Eurosystem will be able to make secondary market purchases of
+  securities issued in jurisdictions experiencing a deterioration in
+  financing conditions not warranted by country-specific fundamentals."
+  Purchases are not restricted ex ante — scale depends on severity.
+
+  ELIGIBLE INSTRUMENTS:
+  Public sector securities with 1-10 year remaining maturity. Private
+  sector securities may be considered "if appropriate."
+
+  ELIGIBILITY CRITERIA:
+  Four cumulative conditions: (1) compliance with EU fiscal framework
+  (no excessive deficit procedure), (2) absence of severe macroeconomic
+  imbalances, (3) fiscal sustainability (per EC, ESM, IMF, ECB
+  analysis), (4) sound macroeconomic policies (compliance with
+  Recovery and Resilience Facility commitments).
+
+  MONETARY POLICY STANCE NEUTRALITY:
+  "Purchases under the TPI would be conducted such that they cause
+  no persistent impact on the overall Eurosystem balance sheet and
+  hence on the monetary policy stance."
+
+  LAYERED DEFENSE:
+  TPI is the third line: (1) PEPP reinvestment flexibility is first,
+  (2) OMT (with ESM conditionality) remains available, (3) TPI fills
+  the gap for non-ESM situations.
+
+key_claims:
+  - claim: "TPI purchases are unlimited ex ante but conditional on policy compliance"
+    evidence: >
+      ECB: "The scale of TPI purchases would depend on the severity
+      of the risks facing monetary policy transmission. Purchases are
+      not restricted ex ante." But activation requires meeting all
+      four eligibility criteria.
+    conditions: >
+      The conditionality creates a policy dilemma: countries most
+      likely to face fragmentation (peripheral, higher debt) may
+      struggle to meet conditions. The deterrent effect depends on
+      market belief in activation willingness.
+
+  - claim: "TPI is designed to not affect the monetary policy stance"
+    evidence: >
+      ECB: purchases "would be conducted such that they cause no
+      persistent impact on the overall Eurosystem balance sheet."
+      This implies sterilization or offsetting measures.
+    conditions: >
+      Pari passu treatment with private creditors removes subordination
+      concern that plagued earlier ECB bond purchases.
+
+applications:
+  - narrative: ecb_easing
+    how: >
+      TPI provides a floor under peripheral spreads during rate hikes,
+      allowing the ECB to tighten without triggering fragmentation.
+      If BTP-Bund spread widens sharply without fundamental cause,
+      TPI activation becomes the expected policy response.
+
+  - concept: market_regime
+    how: >
+      BTP-Bund spread is a diagnostic for euro area regime. Wide
+      spread + ECB hiking = fragmentation risk. TPI existence
+      theoretically caps this risk but has never been activated.
+
+diagnostic_signals:
+  - "BTP-Bund 10yr spread (Italian sovereign risk proxy)"
+  - "Peripheral sovereign CDS spreads"
+  - "ECB rate decision communications mentioning transmission"
+  - "PEPP reinvestment allocation data"

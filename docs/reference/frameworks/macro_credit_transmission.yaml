@@ -1,0 +1,244 @@
+title: "Macro-to-Credit Transmission Channels"
+sources:
+  - name: "Federal Reserve Monetary Policy Report, February 2020"
+    url: "https://www.federalreserve.gov/monetarypolicy/2020-02-mpr-summary.htm"
+  - name: "BIS Annual Economic Report 2014, Chapter III: Growth and Inflation"
+    url: "https://www.bis.org/publ/arpdf/ar2014e3.htm"
+  - name: "Adrian & Shin (2010): Liquidity and Leverage"
+    url: "https://www.newyorkfed.org/research/staff_reports/sr328"
+  - name: "Adrian, Boyarchenko, Giannone (2019): Vulnerable Growth"
+    url: "https://www.newyorkfed.org/research/staff_reports/sr794"
+  - name: "Gilchrist & Zakrajšek (2011): Credit Spreads and Business Cycle Fluctuations"
+    url: "https://www.nber.org/papers/w17021"
+  - name: "Ajello et al (2023): A New Index to Measure U.S. Financial Conditions"
+    url: "https://doi.org/10.17016/2380-7172.3281"
+date: timeless
+relevance: >
+  Core framework for the entire system. Maps which macro variables affect
+  credit spreads, through which channels, with what lags, and under what
+  conditions. This is the analytical backbone that the narrative detection
+  and scenario generation layers should reference.
+
+content: |
+  Credit spreads are driven by four primary transmission channels from
+  the macro environment. Each channel has different speed, persistence,
+  and policy sensitivity.
+
+  CHANNEL 1: MONETARY POLICY → CREDIT CONDITIONS
+  The Fed adjusts administered rates to influence market conditions.
+  In the 2019 easing cycle, the FOMC "lowered the target range a
+  cumulative 75 basis points" across three meetings to 1.5-1.75%.
+  Transmission: policy rate → money market rates → longer-term rates
+  → mortgage rates, corporate bond yields → borrowing conditions.
+
+  Speed: Money market yields "moved lower, roughly in line with the
+  effective federal funds rate" (Fed MPR 2020). Mortgage and corporate
+  rates adjust over weeks. Real economy effects lag quarters.
+
+  The Ajello FCI-G index quantifies this precisely using FRB/US model
+  multipliers: seven financial variables (fed funds, 10yr Treasury,
+  30yr mortgage, BBB corporate yield, equity prices, house prices,
+  dollar index) with dynamic weights capturing lagged effects over
+  1-3 years. A reading of +1.0 means financial conditions are dragging
+  GDP growth by 1 percentage point over the next year.
+
+  Key FCI-G weight insight: the 10yr Treasury yield has NEGATIVE
+  weights (small positive income effect when holding private rates
+  fixed), while the mortgage rate and BBB yield have LARGE positive
+  weights — private long-term rates are what transmit to GDP, not
+  the risk-free rate itself.
+
+  Non-linearity: At the effective lower bound, conventional policy
+  loses traction. QE compresses the term premium but transmits through
+  different actors (bond mutual funds rather than banks). The Fed
+  distinguishes Treasury bill purchases ("purely technical measures")
+  from large-scale asset purchases that ease "broader financial
+  conditions by pressuring longer-term rates downward."
+
+  CHANNEL 2: GROWTH EXPECTATIONS → DEFAULT RISK → SPREADS
+  Economic growth expectations drive the default-risk component of
+  credit spreads through firm fundamentals: weaker growth → lower
+  earnings → higher leverage → increased distance-to-default → wider
+  expected default component of spreads.
+
+  The BIS financial cycle framework reveals this channel operates at
+  two frequencies. The business cycle (3-8 years) drives ordinary
+  fluctuations. The financial cycle (15-20 years, "best measured by
+  a combination of credit aggregates and property prices") drives
+  structural credit booms and busts producing balance sheet recessions
+  with "permanent output losses of 7.5-10%."
+
+  Critical insight: traditional output gap estimates (HP filter,
+  production function) "failed to indicate in real time that the
+  economy had been overheating in the run-up to the Great Recession."
+  Finance-neutral output gaps incorporating credit and property prices
+  perform far better.
+
+  Inflation has decoupled from domestic slack: "a common factor
+  accounts for over half of the total variability of inflation in a
+  panel of advanced economies." The domestic output gap coefficient
+  became statistically insignificant from the late 1990s while the
+  global output gap gained relevance.
+
+  CHANNEL 3: FINANCIAL CONDITIONS → INTERMEDIARY CAPACITY → CREDIT SUPPLY
+  The fastest and most powerful channel. Financial conditions affect
+  intermediary balance sheets, which determine credit supply
+  independently of default risk.
+
+  Adrian & Shin mechanism: asset price changes → net worth changes
+  (mark-to-market) → leverage deviates from target → balance sheet
+  adjustment via repos → demand/supply pressure on assets → further
+  price change (feedback). The GZ excess bond premium captures this
+  channel: EBP accounts for ALL predictive content of credit spreads
+  for GDP growth in the post-1985 period.
+
+  Speed: Days to weeks. Self-reinforcing through procyclical leverage.
+  Repos are the "margin of adjustment" — repo growth explains 24% of
+  leverage variation in broker-dealer data.
+
+  The Brave-Butters NFCI provides a comprehensive measure: 100
+  financial indicators spanning money markets (28), debt/equity
+  markets (27), and banking system (45). After adjusting for economic
+  conditions, money market measures dominate at 54% of variance.
+  The FCI residual (portion unexplained by historical dynamics) is
+  the best predictor of future economic activity — improving GDP
+  forecasts by up to 22% at one-quarter horizon.
+
+  CHANNEL 4: COMMODITY SHOCKS → SECTOR CREDIT → SYSTEMIC SPREAD
+  Oil and commodity price moves affect credit through direct impact
+  on energy sector credit quality and indirect impact through
+  inflation expectations and monetary policy responses.
+
+  Energy issuers are "sizeable issuers of HY debt" (BIS Bulletin 6).
+  During the COVID March 2020 crisis, "major oil exporters fell out
+  over production quotas" — the sell-off "turned into a scramble for
+  cash that caused dislocations even in typically liquid markets."
+
+  CHANNEL INTERACTIONS:
+  Channels rarely operate in isolation. Credit-less recoveries are
+  "the norm rather than the exception" — what matters in recovery
+  is not aggregate credit supply but efficient allocation. Zombie
+  lending (keeping inefficient firms alive) reduces productivity:
+  UK data shows "one third of the productivity slowdown since 2007
+  is due to slower reallocation of resources between firms."
+
+  Public debt above 100% of GDP constrains Channel 1 by limiting
+  fiscal space and raising sovereign risk premia (Cecchetti et al
+  2011). This creates a doom loop where monetary policy must bear
+  more burden, pushing into non-linear territory.
+
+channels:
+  monetary_policy:
+    speed: "1-3 months for full transmission. Market pricing adjusts in days."
+    indicators:
+      - "Fed funds rate level vs Taylor rule prescription"
+      - "2-year Treasury yield (rate expectations)"
+      - "Yield curve slope (10y-2y, 10y-3m)"
+      - "FCI-G index (Ajello et al) — maps financial variable changes to GDP impact"
+      - "30-year mortgage rate"
+      - "BBB corporate bond yield"
+    nonlinearities:
+      - "Spread sensitivity to rates increases at higher leverage levels"
+      - "Delayed cuts vs market expectations more damaging than absolute rate level"
+      - "Speed of tightening matters: 425bp in 12 months differs from 425bp over 3 years"
+      - "FCI-G 3-year lookback can show tightening from past hikes even as current conditions ease"
+
+  growth_expectations:
+    speed: "Weeks to months. Expectation shifts move faster than data confirms."
+    indicators:
+      - "ISM Manufacturing and Services PMIs"
+      - "Initial jobless claims (weekly, leading)"
+      - "Finance-neutral output gap (Borio et al, BIS)"
+      - "Credit-to-GDP gap (BIS long-term financial cycle)"
+      - "Earnings revision breadth"
+      - "Distance-to-default (Merton model)"
+    nonlinearities:
+      - "Growth expectations below ~1.5% GDP trigger credit sensitivity"
+      - "Recession probability crossing 50% is a regime break for credit"
+      - "Financial cycle peak (credit gap turning negative) signals potential balance sheet recession"
+
+  financial_conditions:
+    speed: "Days. Financial conditions affect credit almost immediately."
+    indicators:
+      - "VIX / volatility risk premium (implied minus realized)"
+      - "Primary dealer repo growth (weekly, FR2004)"
+      - "Excess bond premium (Gilchrist-Zakrajšek)"
+      - "Chicago Fed NFCI and adjusted NFCI"
+      - "Broker-dealer CDS spreads"
+      - "SLOOS lending standards"
+      - "Dollar index (DXY) — stronger dollar = tighter global conditions"
+    nonlinearities:
+      - "VIX above 30 activates self-reinforcing dynamics"
+      - "NFCI divergence from adjusted NFCI signals correction ahead"
+      - "Leverage is procyclical — VaR-based risk management causes banks to expand in low-vol and contract in high-vol"
+
+  commodity_shocks:
+    speed: "Days for energy sector. Weeks for broader growth expectations."
+    indicators:
+      - "WTI crude oil price and momentum"
+      - "Energy sector HY OAS vs broad HY OAS"
+      - "Breakeven inflation rates (5y, 10y)"
+      - "Copper (growth proxy)"
+    nonlinearities:
+      - "Oil moves >30% in <1 month are regime events"
+      - "Demand-driven oil crash more negative for credit than supply-driven"
+
+key_claims:
+  - claim: "Financial conditions channel dominates on short timescales, growth channel on medium timescales"
+    evidence: >
+      Adrian et al (2019) Vulnerable Growth: financial conditions predict
+      left-tail GDP outcomes at quarterly horizon. Brave-Butters NFCI:
+      FCI residual improves GDP forecasts by up to 22% at 1-quarter horizon
+      but only ~10% at 6-quarter horizon. GZ EBP: maximum GDP impact at
+      5-quarter lag (0.5pp below trend per 1-sigma shock).
+    conditions: >
+      Absent a major shock, spreads mean-revert from financial-conditions-
+      driven moves. Growth-driven moves are more persistent.
+
+  - claim: "Multiple channels activating simultaneously creates nonlinear spread response"
+    evidence: >
+      March 2020: ~700bp HY widening in 3 weeks (all channels active —
+      growth collapse, intermediary stress, oil crash, policy uncertainty).
+      2022 tightening: only ~150bp widening over 6 months (monetary
+      channel only, growth was stable, intermediary balance sheets healthy).
+    conditions: >
+      Single-channel shocks tend to produce 50-150bp widening.
+      Multi-channel shocks produce 200bp+.
+
+  - claim: "The FCI-G lagged effects can persist for years — past accommodation can offset current tightening and vice versa"
+    evidence: >
+      Ajello et al FCI-G: "the degree of tightening estimated with a
+      three-year lookback window is smaller than what is measured by the
+      index with a one-year lookback window" because "highly accommodative
+      conditions that were in place in the aftermath of the COVID-19
+      pandemic through mid-2021 have partly offset the restraining effects."
+    conditions: >
+      3-year lookback captures full lag structure. 1-year lookback is
+      more responsive to current conditions. Both provide useful signals.
+
+applications:
+  - concept: market_regime
+    how: >
+      Regime is determined by which channels are dominant and whether
+      they reinforce or conflict. Normal: Channel 1 drives, others stable.
+      Stress: Channel 3 dominates, amplifying Channel 2. Stagflation:
+      Channel 4 conflicts with Channel 1.
+
+  - concept: credit_liquidity
+    how: >
+      Channel 3 determines speed of deterioration. The procyclical
+      leverage feedback loop means credit liquidity can evaporate faster
+      than fundamentals suggest. Repo growth and dealer balance sheets
+      provide early warning.
+
+  - concept: rates_expectations
+    how: >
+      Channel 1's effectiveness depends on the term premium. Under QE
+      (compressed term premium), short-rate changes have outsized curve
+      effects. With elevated term premium, short-rate signals are diluted.
+
+  - narrative: fed_cuts_delayed
+    how: >
+      Delayed cuts keep Channel 1 restrictive. Key diagnostic: whether
+      EBP is rising despite stable policy — signals intermediary-driven
+      tightening beyond what the policy rate implies.

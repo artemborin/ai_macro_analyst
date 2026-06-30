@@ -1,0 +1,31 @@
+as_of: '2026-06-05'
+fed:
+  policy_rate: "4.25-4.50"
+  last_decision: "hold (2026-05-06)"
+  bias: mildly_dovish
+  key_themes:
+    - inflation progress but services prices still watched
+    - labor market cooling gradually
+  forward_guidance: "Officials are data dependent and want more confirmation before easing."
+  dissents: none
+  recent_items:
+    - date: '2026-06-04'
+      type: speech
+      speaker: Chair Powell
+      summary: "Policy can become less restrictive if inflation continues to cool."
+  stance_trajectory: "gradual dovish shift as labor data soften."
+ecb:
+  policy_rate: "2.00"
+  last_decision: "cut (2026-06-04)"
+  bias: mildly_dovish
+  key_themes:
+    - inflation returning toward target
+    - growth remains subdued
+  forward_guidance: "Further moves depend on incoming inflation and wage data."
+  dissents: none
+  recent_items:
+    - date: '2026-06-04'
+      type: monetary_policy_decision
+      speaker: ECB
+      summary: "ECB cut rates while avoiding a preset path."
+  stance_trajectory: "easing bias but cautious about committing to a sequence."

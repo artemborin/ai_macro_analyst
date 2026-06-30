@@ -1,0 +1,121 @@
+title: "September 2019 Repo Market Stress"
+sources:
+  - name: "Avalos, Ehlers, Eren (2019): September stress in dollar repo markets"
+    url: "https://www.bis.org/publ/qtrpdf/r_qt1912v.htm"
+  - name: "Federal Reserve Monetary Policy Report, February 2020"
+    url: "https://www.federalreserve.gov/monetarypolicy/2020-02-mpr-summary.htm"
+date: 2019-09
+relevance: >
+  Reveals structural vulnerabilities in the repo market — the core
+  funding mechanism for the leverage cycle documented by Adrian & Shin.
+  Shows how reserve distribution, dealer concentration, and QT interact
+  to create sudden funding stress even outside broader financial crises.
+
+content: |
+  On September 17, 2019, the secured overnight funding rate (SOFR)
+  more than doubled and the intraday range jumped to about 700 basis
+  points (from a normal 10-20bp range). The effective federal funds
+  rate rose 5bp above its target to 2.30%, with an intraday range of
+  nearly 200bp (from a typical <10bp range).
+
+  PROXIMATE CAUSES:
+  Corporate tax due date and large Treasury settlement created acute
+  reserve demand. But "none of these temporary factors can fully
+  explain the exceptional jump in repo rates."
+
+  STRUCTURAL FACTORS:
+
+  1. Reserve concentration in four banks: The four largest US banks
+  became key marginal repo lenders, with their net lending position
+  reaching ~$300B by mid-2019. But they held only ~25% of reserves
+  while holding >50% of bank-held Treasury securities.
+
+  2. Asset composition shift: Banks' liquid asset holdings became
+  "increasingly skewed towards US Treasuries" — usable for repo
+  collateral but not instantly deployable as cash to lend into the
+  repo market. Reserves (immediately deployable) were scarcer.
+
+  3. TGA volatility: Treasury General Account balance "grew in size
+  and became more volatile, especially after 2015." After the debt
+  ceiling was suspended in August 2019, Treasury drained "$120 billion
+  of reserves in the 30 days between 14 August and 17 September
+  alone, and half of this amount in the last week."
+
+  4. QT effects: The Federal Reserve's balance sheet runoff removed
+  about $600B of reserves over nearly two years (Oct 2017 to mid-2019).
+  Combined with TGA volatility, this left the system with less buffer.
+
+  5. Hysteresis from abundant reserves: "If it persists for a prolonged
+  period, it may result in hysteresis effects that hamper market
+  functioning. For instance, the internal processes and knowledge that
+  banks need to ensure prompt and smooth market operations may start
+  to decay."
+
+  6. Hedge fund repo demand: "Leveraged players (eg hedge funds) were
+  increasing their demand for Treasury repos to fund arbitrage trades
+  between cash bonds and derivatives" — basis trades. MMFs lending
+  to these players via FICC-cleared repos reached ~20% of total
+  MMF repo lending.
+
+  FED RESPONSE:
+  September 18-20: overnight repo operations to primary dealers ($75B).
+  Expanded to term repos (2-6 weeks) and increased in size.
+  October 11: Treasury bill purchases at $60B/month pace to offset
+  non-reserve liability growth.
+  February 2020: Fed characterized these as "purely technical measures"
+  unrelated to policy stance.
+
+key_claims:
+  - claim: "Four banks became the marginal lender in US repo markets, holding >50% of bank Treasury securities but only ~25% of reserves"
+    evidence: >
+      BIS: "the big four banks alone accounted for more than 50% of the
+      total Treasury securities held by banks in the United States — the
+      largest 30 banks held about 90%. At the same time, the four largest
+      banks held only about 25% of reserves."
+    conditions: >
+      Structural vulnerability: concentration of marginal lending in a
+      small number of institutions whose liquid assets were skewed toward
+      illiquid-at-short-notice Treasuries rather than reserves.
+
+  - claim: "TGA drainage of $120B in 30 days was the proximate trigger"
+    evidence: >
+      BIS: Treasury "draining more than $120 billion of reserves in the
+      30 days between 14 August and 17 September alone, and half of this
+      amount in the last week." Compared to Fed QT which removed ~$600B
+      over nearly two years.
+    conditions: >
+      The speed of reserve drainage matters more than the total amount.
+      Slow, predictable drainage (QT) was manageable; sudden, large
+      drainage (TGA) was not.
+
+  - claim: "Hedge fund basis trades compounded repo demand"
+    evidence: >
+      BIS: "leveraged players (eg hedge funds) were increasing their
+      demand for Treasury repos to fund arbitrage trades between cash
+      bonds and derivatives." FICC-cleared repos, connecting hedge funds
+      to MMFs through dealer sponsors, accounted for ~20% of total MMF
+      repo lending.
+    conditions: >
+      The basis trade creates leveraged demand for repo financing that
+      is sensitive to repo rate spikes — creating a feedback loop between
+      repo rates and Treasury market liquidity.
+
+applications:
+  - concept: credit_liquidity
+    lesson: >
+      Repo market is the plumbing of the leverage cycle. Stress in repo
+      markets can propagate to broader credit markets through dealer
+      balance sheet constraints, even without credit events.
+
+  - narrative: rate_leverage_squeeze
+    lesson: >
+      QT reduces the reserve cushion, creating fragility. The interaction
+      of reserve levels, TGA volatility, and concentrated repo lending
+      creates a non-linear stress threshold.
+
+diagnostic_signals:
+  - "SOFR rate vs fed funds rate (divergence signals repo stress)"
+  - "Reserve balances at the Fed (level and rate of change)"
+  - "Treasury General Account balance and volatility"
+  - "FICC-cleared repo volumes"
+  - "Fed repo operation take-up rates"

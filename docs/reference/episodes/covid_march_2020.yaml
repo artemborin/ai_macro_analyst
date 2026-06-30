@@ -1,0 +1,247 @@
+title: "March 2020 Credit Market Crash and Fed Intervention"
+sources:
+  - name: "Aramonte & Avalos (2020): The recent distress in corporate bond markets: cues from ETFs"
+    url: "https://www.bis.org/publ/bisbull06.htm"
+  - name: "Sharpe & Zhou (2020): The Corporate Bond Market Crises and the Government Response"
+    url: "https://doi.org/10.17016/2380-7172.2769"
+  - name: "Fed emergency facilities listing"
+    url: "https://www.federalreserve.gov/funding-credit-liquidity-and-loan-facilities.htm"
+date: 2020-03
+relevance: >
+  Most important modern episode for credit macro analysis. Every transmission
+  channel was activated simultaneously. Sets calibration bounds for extreme
+  stress scenarios and demonstrates the power of central bank backstops.
+
+content: |
+  THREE PHASES OF THE COVID CREDIT CRISIS (per BIS Bulletin 6):
+
+  Phase 1 — "Risk-off" (mid-January to late February): investors
+  recognized the seriousness of the outbreak in China. "Relatively
+  mild phase mostly affected stock, commodity and FX markets, while
+  corporate credit remained largely unscathed."
+
+  Phase 2 — "Flight to safety" (late February to early March): news
+  of rapid spread in Italy and then Europe. "Equities deepened their
+  losses, while the turbulence spread to government bond markets.
+  Corporate credit spreads in both USD and EUR began to widen,
+  particularly in the high-yield segment."
+
+  Phase 3 — "Dash for cash" (early to mid-March): "major oil
+  exporters fell out over production quotas. The sell-off, unusually
+  virulent, turned into a scramble for cash that caused dislocations
+  even in typically liquid markets, such as those of government bonds."
+  Corporate spreads surged, especially in IG.
+
+  ETF DISCOUNTS AS STRESS INDICATOR:
+  "In mid-March, some of the largest ETFs in both the IG and HY
+  segments recorded NAV discounts in excess of 5%." IG ETF median
+  discount exceeded HY median, but HY showed wider dispersion with
+  some discounts exceeding 9%. Key explanation: ETF prices incorporate
+  information faster than bond NAVs — "ETF prices are probably more
+  suitable inputs to monitoring efforts and to risk management models
+  than relatively stale bond benchmarks."
+
+  DEALER BEHAVIOR AND CAPACITY:
+  BIS: dealers "increasing bid-ask spreads in the face of surging
+  sales from clients" while "reducing the net dollar amount of IG and
+  HY bonds they bought." Two diverging trends: more securities traded
+  but at lower dollar amounts per trade — consistent with dealers
+  managing inventory by widening prices, not absorbing risk.
+
+  The Sharpe-Zhou FEDS Note provides precise transaction cost data:
+  IG transaction costs nearly tripled from ~30bps in February to ~90bps
+  in mid-March — "levels not seen since the financial crises that
+  precipitated the Great Recession." Block trade costs in IG jumped
+  from 24bps to over 150bps.
+
+  Non-primary dealers shifted from buying to selling, causing dealer
+  inventories to plummet. Customer-to-customer electronic trading
+  costs exploded to 165bps — more than double C-to-D costs.
+
+  BOND-CDS BASIS DIVERGENCE:
+  The gap between bond spreads and CDS spreads widened significantly,
+  confirming that cash bond illiquidity (not credit risk per se) was
+  driving spread widening. "More pronounced in US IG than its European
+  counterpart" for IG; moved in lockstep for HY.
+
+  MMLF SPILLOVER EFFECT:
+  A critical cross-market spillover: after the Fed's Money Market
+  Mutual Fund Liquidity Facility (MMLF) was announced on March 18,
+  investors rotated from short-duration IG ETFs into money market
+  funds. "IG ETFs with duration under three years recorded a larger
+  NAV discount than average (6.9% versus 5.3%), indicating stronger
+  selling pressure." This demonstrates that policy interventions in
+  one market can temporarily worsen conditions in adjacent markets.
+
+  FED FACILITIES AND THEIR IMPACT:
+
+  PDCF (announced March 17, operational March 20): 90-day term
+  funding for primary dealers, accepting IG corporate bonds as
+  collateral. Dealers started accumulating IG bond inventory
+  immediately.
+
+  SMCCF (announced March 23): unprecedented — Fed purchasing
+  investment-grade corporate bonds in secondary markets. Initial
+  design: IG bonds with ≤5yr maturity. Sharpe-Zhou find that eligible
+  bonds (maturity just under 5 years) saw an extra 21bps decline in
+  transaction costs vs ineligible bonds in the first week — "a direct
+  causal identification of the SMCCF's impact."
+
+  The extra benefit for eligible bonds shrank to 15bps in week 2 and
+  9bps (insignificant) in week 3 — the improvement "diffused
+  throughout the market to non-eligible bonds."
+
+  April 9 expansion: SMCCF expanded to include recent fallen angels
+  (BB-/Ba3, downgraded after March 22) and HY bond ETFs. Treasury
+  equity investment raised from $10B to $25B. "Removing the hard
+  eligibility boundary between investment-grade and high-yield debt
+  was seen as a way to soften potential 'cliff effects.'"
+
+  ANNOUNCEMENT vs ACTUAL PURCHASES:
+  "These liquidity benefits, and the concomitant easing in corporate
+  bond yield spreads, took place before a single bond was actually
+  purchased by the facility." ETF purchases started May 12, individual
+  bonds June 16. As of July 31, only ~$12B of $250B capacity used.
+  "While such a broad-based and speedy rebound might seem improbable
+  given the relatively modest resources actually deployed, ideally,
+  this is how a backstop is supposed to work."
+
+  BROADER FACILITIES:
+  CPFF (March 17), PDCF (March 17), MMLF (March 18), PMCCF (March 23),
+  SMCCF (March 23), TALF (March 23), Municipal Liquidity Facility,
+  Main Street Lending Program — comprehensive facility architecture.
+
+timeline:
+  2020-01_to_02_19:
+    event: "Phase 1: Risk-off. COVID in China. Credit largely unscathed."
+    hy_oas: "~3.50"
+    vix: "~14"
+
+  2020-02_24_to_03_06:
+    event: "Phase 2: Flight to safety. Italy lockdown."
+    hy_oas: "~4.20 → ~5.50"
+    vix: "~40"
+
+  2020-03-09:
+    event: "Oil price war. Energy HY collapses. Phase 3 begins."
+    oil_wti: "$31 (from $53 two weeks prior)"
+    credit_dynamic: "Energy sector HY blow-out. Dual shock: COVID demand + oil supply war."
+
+  2020-03-12:
+    event: "VIX peaks at GFC levels. ETF NAV discounts spike."
+    vix: "75.47 (exceeded 2008)"
+    credit_dynamic: "Dealers reduce net risk-taking. NAV discounts reach 5%+ for major ETFs."
+
+  2020-03-17_to_18:
+    event: "Fed announces CPFF, PDCF, MMLF."
+    credit_dynamic: "MMLF restores MMF confidence but triggers IG ETF → MMF rotation."
+
+  2020-03-19:
+    event: "Second wave of NAV discounts from IG ETF → MMF rotation."
+    credit_dynamic: "IG duration <3yr ETFs hit 6.9% discount. IG mutual fund outflows surge."
+
+  2020-03-23:
+    event: "Fed announces SMCCF/PMCCF. Market bottom."
+    hy_oas: "~10.87 (peak)"
+    credit_dynamic: >
+      Immediate reversal. NAV discounts turned to premiums in some cases.
+      MMF inflows decelerated. Equity market hit new low same day but
+      corporate credit reversed — credit led the recovery.
+
+  2020-04_to_06:
+    event: "Recovery phase. Record corporate issuance."
+    hy_oas: "~7.00 → 5.50"
+    credit_dynamic: "Companies front-loaded issuance while backstop was active."
+
+key_claims:
+  - claim: "IG transaction costs nearly tripled in two weeks — from 30bps to 90bps"
+    evidence: >
+      Sharpe & Zhou: "Perhaps most dramatic was the near tripling in the
+      average cost for investment-grade bond transactions, from around 30
+      basis points in February to nearly 90 basis points in mid-March,
+      levels not seen since the financial crises that precipitated the
+      Great Recession."
+    conditions: "Block trades worse: 24bps → 150+bps."
+
+  - claim: "SMCCF eligible bonds showed 21bps extra transaction cost improvement vs ineligible bonds"
+    evidence: >
+      Sharpe & Zhou: "bonds with remaining maturities just below that
+      [5-year] boundary exhibited an additional 21 basis points decline
+      in transaction costs during the week following the announcement of
+      the SMCCF" vs bonds just above the boundary.
+    conditions: "Effect diffused to ineligible bonds within 2-3 weeks."
+
+  - claim: "Fed backstop reversed credit stress before a single bond was purchased"
+    evidence: >
+      Sharpe & Zhou: "these liquidity benefits took place before a single
+      bond was actually purchased." ETF purchases started May 12, bonds
+      June 16. Only $12B of $250B capacity used by July 31. "Ideally,
+      this is how a backstop is supposed to work."
+    conditions: >
+      Requires credible balance sheet capacity. Fed had unlimited.
+      Creates moral hazard: "this action potentially could have some
+      longer-term effects" — firms may employ greater leverage expecting
+      future backstops.
+
+  - claim: "ETF prices lead bond NAVs in incorporating information, especially during stress"
+    evidence: >
+      BIS Bulletin 6: "surprises in ETF prices explain future unexpected
+      NAV and price dynamics much better than NAVs do, suggesting that
+      information flows from prices to NAVs." NAVs become staler as
+      volatility rises — "NAV returns can be forecast by their own lags,
+      especially when market stress is elevated."
+    conditions: >
+      Makes ETF prices better real-time monitoring inputs than bond
+      benchmarks during crises.
+
+  - claim: "Policy interventions in one market can temporarily worsen adjacent markets"
+    evidence: >
+      BIS Bulletin 6: MMLF announcement (March 18) restored MMF
+      confidence, triggering rotation from short-duration IG ETFs to MMFs.
+      IG ETFs with duration <3yr recorded 6.9% NAV discount (vs 5.3%
+      average). IG mutual fund outflows accelerated.
+    conditions: >
+      "An important lesson is that briefly unsettled markets can be a
+      sign that policy decisions have been effective, as imbalances that
+      have cumulated over time are unwound quickly."
+
+applications:
+  - concept: market_regime
+    lesson: >
+      All dimensions can flip to stress simultaneously. The system
+      should have a crisis classification above normal risk_off. ETF
+      NAV discounts >3% and IG transaction costs >60bps signal
+      transition from risk_off to crisis.
+
+  - concept: credit_liquidity
+    lesson: >
+      HY OAS peak of 10.87 sets the calibration bound for severe
+      stress (short of GFC). Recovery to 5.50 within 3 months
+      demonstrates the speed of policy backstop effectiveness.
+
+  - narrative: financial_contagion
+    lesson: >
+      Fund flow → forced selling → broader market dysfunction is the
+      primary modern contagion channel. Cross-market policy spillovers
+      are an additional contagion vector.
+
+  - narrative: oil_supply_shock
+    lesson: >
+      Oil shock → credit contagion pathway activates when energy is
+      a meaningful share of HY index and concurrent with other stress.
+
+diagnostic_signals:
+  crisis_onset:
+    - "ETF NAV discounts exceeding 3-5%"
+    - "Bond-CDS basis widening sharply"
+    - "IG transaction costs exceeding 60bps"
+    - "Dealer inventories declining"
+    - "Corporate bond fund outflows exceeding $10B/week"
+    - "Primary market shut (zero new issuance)"
+
+  crisis_reversal:
+    - "Central bank backstop announcement"
+    - "ETF NAV premiums appearing"
+    - "Primary market reopening"
+    - "Dealer inventory rebuilding"
+    - "Transaction costs declining toward 40bps"
